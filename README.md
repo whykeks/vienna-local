@@ -1,5 +1,9 @@
 # Vienna Local
 
+## [Скачать Vienna Local v1.0.0 для Windows (ZIP)](https://github.com/whykeks/vienna-local/releases/download/v1.0.0/vienna-local-windows-v1.0.0.zip)
+
+Распакуйте архив и запустите `start.bat`. Требования для первого запуска указаны ниже.
+
 Локальный классификатор изображений товарных знаков для Windows 10/11 x64. Gemma 4 12B выделяет предметы, формы, цвета и другие детали. Qwen3-VL 8B сверяет их с изображением и подбирает коды Венской классификации из `full.xml`.
 
 ![Vienna Local: исходная эмблема и семь предложенных классов](https://github.com/user-attachments/assets/8bb6d366-e4f7-4570-83a8-26162d2e0dbc)
