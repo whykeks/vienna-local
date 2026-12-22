@@ -8,6 +8,13 @@
 
 ![Vienna Local: исходная эмблема и семь предложенных классов](https://github.com/user-attachments/assets/8bb6d366-e4f7-4570-83a8-26162d2e0dbc)
 
+## Модели
+
+| Модель | Тег в Ollama | Назначение |
+| --- | --- | --- |
+| Gemma 4 12B | `gemma4:12b` | Описывает предметы, формы, цвета и другие детали изображения. |
+| Qwen3-VL 8B Instruct, Q4_K_M | `qwen3-vl:8b-instruct-q4_K_M` | Сверяет детали с изображением и подбирает коды Венской классификации из `full.xml`. |
+
 ## Запуск
 
 1. Установите Python 3.12 x64 с Python Launcher и [Ollama для Windows](https://ollama.com/download/windows).
