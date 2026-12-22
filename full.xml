@@ -1,0 +1,2791 @@
+<?xml version="1.0" encoding="utf-8"?>
+<?xml-stylesheet href="../../xslt/vienna.xsl" type="text/xsl"?>
+<index size="354384">
+	<category id="1" text="CELESTIAL BODIES, NATURAL PHENOMENA, GEOGRAPHICAL MAPS">
+		<division id="1" text="STARS, COMETS">
+			<notes>
+				<note>Including stars which indicate military rank.</note>
+				<note>Not including sparks (<ref>1.15.7</ref>), star-shaped throwing weapons such as ninja stars (<ref>23.1.25</ref>), the Star of David (<ref>24.11.15</ref>) and asterisks (<ref>24.17.3</ref>).</note>
+			</notes>
+			<section id="1" aux="">Stars</section>
+			<section id="15" aux="">Comets, stars with tail</section>
+			<section id="17">Compass cards<note>Not including compasses, mariners' compasses (<ref>17.5.1</ref>).</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>1.1</ref></text>
+				<head>(associated with Principal Sections <ref>1.1.1</ref>, <ref>1.1.15</ref>)</head>
+				<auxiliary id="2">One star</auxiliary>
+				<auxiliary id="3">Two stars</auxiliary>
+				<auxiliary id="4">Three stars</auxiliary>
+				<auxiliary id="5">More than three stars<note>Not including constellations and groups of stars of division <ref>1.11</ref>.</note></auxiliary>
+				<auxiliary id="6">Concentric stars</auxiliary>
+				<auxiliary id="8">Stars with three points</auxiliary>
+				<auxiliary id="9">Stars with four points</auxiliary>
+				<auxiliary id="10">Stars with more than four points</auxiliary>
+				<auxiliary id="12">Stars with uneven points<note>Including sparks consisting of uneven-pointed stars.</note></auxiliary>
+				<auxiliary id="13">Stars with rays or radiating lines</auxiliary>
+				<auxiliary id="14">Incomplete stars</auxiliary>
+				<auxiliary id="16">Stars with points ending in spheres</auxiliary>
+				<auxiliary id="20">Star, personified or representing a human face or the head of an animal</auxiliary>
+				<auxiliary id="25">Other representations of stars, not classified in division <ref>1.11</ref></auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="SUN">
+			<note>Representations of the sun consisting solely of a disk without rays, should be placed in the appropriate sections of both division <ref>1.3</ref> and division <ref>26.1</ref>.</note>
+			<section id="1" aux="">Sun rising or setting</section>
+			<section id="2" aux="">Other representations of the sun</section>
+			<section id="19">Several suns<note>Not including several suns forming a constellation (<ref>1.11</ref>).</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>1.3</ref></text>
+				<head>(associated with Principal Sections <ref>1.3.1</ref>, <ref>1.3.2</ref>)</head>
+				<auxiliary id="6">Sun with landscapes</auxiliary>
+				<auxiliary id="7">Sun with human beings or parts of the human body</auxiliary>
+				<auxiliary id="8">Sun with animals</auxiliary>
+				<auxiliary id="9">Sun with plants</auxiliary>
+				<auxiliary id="10">Sun with clouds, rain, drops of water or representations of other natural phenomena</auxiliary>
+				<auxiliary id="11">Sun with manufactured articles or industrial products</auxiliary>
+				<auxiliary id="12">Sun with other figurative elements</auxiliary>
+				<auxiliary id="13">Sun with inscriptions</auxiliary>
+				<auxiliary id="15">Sun with rays constituted by rectilinear lines, sheaves of lines or bands</auxiliary>
+				<auxiliary id="16">Sun with rays constituted by flames or wavy lines, sheaves of lines or bands</auxiliary>
+				<auxiliary id="17">Sun with rays constituted by triangles</auxiliary>
+				<auxiliary id="18">Sun with irregular rays (corona)</auxiliary>
+				<auxiliary id="20">Sun, personified or representing a human face or the head of an animal</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="EARTH, TERRESTRIAL GLOBES, PLANETS">
+			<section id="1" aux="">Terrestrial globes</section>
+			<section id="15">Parts of terrestrial globes</section>
+			<section id="24">Saturn</section>
+			<section id="25">Other planets</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>1.5</ref></text>
+				<head>(associated with Principal Section <ref>1.5.1</ref>)</head>
+				<auxiliary id="2">Terrestrial globes with representation solely of meridians and parallels</auxiliary>
+				<auxiliary id="3">Terrestrial globes in flattened form</auxiliary>
+				<auxiliary id="4">Two terrestrial globes, maps of the world in two hemispheres</auxiliary>
+				<auxiliary id="5">Free-standing terrestrial globes</auxiliary>
+				<auxiliary id="6">Terrestrial globes with a banderole or an inscription</auxiliary>
+				<auxiliary id="7">Terrestrial globes with human beings or parts of the human body</auxiliary>
+				<auxiliary id="8">Terrestrial globes with animals</auxiliary>
+				<auxiliary id="9">Terrestrial globes with plants</auxiliary>
+				<auxiliary id="10">Terrestrial globes with clouds, rain, drops of water or representations of other natural phenomena</auxiliary>
+				<auxiliary id="11">Terrestrial globes with manufactured articles or industrial products</auxiliary>
+				<auxiliary id="12">Terrestrial globes with other figurative elements</auxiliary>
+				<auxiliary id="23">Other representations of the Earth or of the terrestrial globe</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="MOON">
+			<note>Including representations of the moon with star(s).</note>
+			<section id="1" aux="">Full moon, several moons</section>
+			<section id="6" aux="">Crescent moon, half-moon</section>
+			<section id="19" aux="">Several crescents or half-moons</section>
+			<section id="22">Lunar globe</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>1.7</ref></text>
+				<head>Auxiliary Section Associated with Principal Section <ref>1.7.1</ref></head>
+				<auxiliary id="3">Full moon, personified or representing a human face or the head of an animal</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>1.7.6</ref>, <ref>1.7.19</ref></head>
+				<auxiliary id="7">Crescent or half-moon with human beings or parts of the human body</auxiliary>
+				<auxiliary id="8">Crescent or half-moon with animals</auxiliary>
+				<auxiliary id="10">Crescent or half-moon with clouds, rain, drops of water or representations of other natural phenomena</auxiliary>
+				<auxiliary id="11">Crescent or half-moon with manufactured articles or industrial products</auxiliary>
+				<auxiliary id="12">Crescent or half-moon with other figurative elements</auxiliary>
+				<auxiliary id="20">Crescent or half-moon, personified or representing a human face or the head of an animal</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>1.7.1</ref>, <ref>1.7.6</ref>, <ref>1.7.19</ref></head>
+				<auxiliary id="9">Full moon, crescent or half-moon with crescent or half-moon with plants</auxiliary>
+				<auxiliary id="13">Full moon, crescent or half-moon with crescent or half-moon with inscriptions</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="11" text="CONSTELLATIONS, GROUPS OF STARS, STARRY SKY, CELESTIAL GLOBES, CELESTIAL MAPS">
+			<section id="1" aux="">Constellations, galaxies</section>
+			<section id="12">Starry sky</section>
+			<section id="15">Celestial globes, celestial maps</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>1.11</ref></text>
+				<head>(associated with Principal Section <ref>1.11.1</ref>)</head>
+				<auxiliary id="2">Orion</auxiliary>
+				<auxiliary id="3">Southern Cross</auxiliary>
+				<auxiliary id="4">Great Bear, Little Bear</auxiliary>
+				<auxiliary id="8">Stars grouped in circles, ovals or other geometrical figures</auxiliary>
+				<auxiliary id="9">Milky Way, galaxies</auxiliary>
+				<auxiliary id="10">Other constellations or groups of stars (except A <ref>1.11.8</ref>)<notes>
+						<note>Including groups with sun(s), moon(s) and star(s).</note>
+						<note>Not including crescent or half-moon with star(s) (<ref>1.7.6</ref> and <ref>1.7.19</ref>).</note>
+					</notes></auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="13" text="ARMILLARY SPHERES, PLANETARIA, ASTRONOMIC ORBITS, ATOMIC MODELS, MOLECULAR MODELS">
+			<section id="1" aux="">Armillary spheres, planetaria, astronomic orbits, atomic models, molecular models</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>1.13</ref></text>
+				<head>(associated with Principal Section <ref>1.13.1</ref>)</head>
+				<auxiliary id="2">Armillary spheres, planetaria</auxiliary>
+				<auxiliary id="5">Astronomic orbits</auxiliary>
+				<auxiliary id="10">Atomic orbits</auxiliary>
+				<auxiliary id="15">Atomic models, molecular models, representations of human, animal or vegetal cells, images of bacteria or viruses, DNA helixes</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="15" text="NATURAL PHENOMENA">
+			<note>Not including sets of lines evoking sound or electromagnetic waves (A <ref>26.11.22</ref>).</note>
+			<section id="1">Rainbows</section>
+			<section id="3">Lightning</section>
+			<section id="5">Flames</section>
+			<section id="7">Sparks, explosions, exploding fireworks<note>Not including sparks represented by stars with irregular tips (<ref>1.1.1</ref>), nor bombs with sparks (<ref>23.3.10</ref>).</note></section>
+			<section id="9">Luminous sources, rays, shafts of light</section>
+			<section id="11">Clouds, fog, vapor, smoke</section>
+			<section id="13">Rain, hail</section>
+			<section id="14">Puddles (of water)</section>
+			<section id="15" aux="">Drops</section>
+			<section id="17">Snow, snowflakes or snow crystals</section>
+			<section id="19">Icicles, stalactites, stalagmites, mineral crystals</section>
+			<section id="21">Bubbles, frothy masses<note>Including speech bubbles.</note></section>
+			<section id="23">Vortices, rotary movements, tornadoes<note>Not including astronomic orbits (<ref>1.13.1</ref>), atomic orbits (<ref>1.13.1</ref>), concentric circles (<ref>26.1.4</ref> or <ref>26.1.5</ref>) and spirals (<ref>26.1.5</ref>).</note></section>
+			<section id="24">Waves<note>Not including waves represented by wavy lines (<ref>26.11.1</ref> to <ref>26.11.3</ref>).</note></section>
+			<section id="25">Other natural phenomena not classified in other divisions or categories<note>Including aurora borealis (northern lights).</note></section>
+			<auxiliaries>
+				<text>Auxiliary Section of Division <ref>1.15</ref></text>
+				<head>(associated with Principal Section <ref>1.15.15</ref>)</head>
+				<auxiliary id="16">Several drops, juxtaposed, tangential or intersecting</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="17" text="GEOGRAPHICAL MAPS, PLANISPHERES">
+			<note>Not including maps of the world in two hemispheres (<ref>1.5.1</ref>).</note>
+			<section id="1" aux="">Planispheres</section>
+			<section id="2" aux="">Continents</section>
+			<section id="7" aux="">Groups of countries</section>
+			<section id="11" aux="">Isolated countries</section>
+			<section id="12" aux="">Islands, archipelagoes</section>
+			<section id="13" aux="">Parts of a country</section>
+			<section id="14" aux="">Urban plans</section>
+			<section id="15" aux="">Polar maps</section>
+			<section id="25" aux="">Other geographical maps</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>1.17</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>1.17.2</ref></head>
+				<auxiliary id="3">Europe, Asia, Eurasia</auxiliary>
+				<auxiliary id="4">America<note>Includes the whole of the continent of America (North, South and Central America) or any one or any two of the separate parts of the continent of America.</note></auxiliary>
+				<auxiliary id="5">Africa</auxiliary>
+				<auxiliary id="6">Australia, Oceania</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>1.17.1</ref>-<ref>1.17.25</ref></head>
+				<auxiliary id="16">Physical maps</auxiliary>
+				<auxiliary id="17">Political maps</auxiliary>
+				<auxiliary id="18">Economic maps</auxiliary>
+				<auxiliary id="19">Tourist maps</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="2" text="HUMAN BEINGS">
+		<notes>
+			<note>Inscriptions representing a human being will be placed in <ref>27.3.1</ref>.</note>
+			<note>Heads will be placed in the appropriate sections of divisions <ref>2.1</ref>, <ref>2.3</ref>, <ref>2.5</ref> or <ref>2.7</ref>, and not in <ref>2.9.25</ref>.</note>
+		</notes>
+		<division id="1" text="MEN">
+			<section id="1">Heads, busts</section>
+			<section id="2" aux="">Armed men or men wearing armour or a uniform</section>
+			<section id="3" aux="">Religious figures, men wearing a robe or a toga</section>
+			<section id="4" aux="">Men wearing either their traditional clothing, or a folk or historical costume<notes>
+					<note>Including, for example, cowboys, native Americans, indigenous men, wearing their traditional clothing.</note>
+					<note>Not including religious figures and men wearing a robe or a toga (<ref>2.1.3</ref>).</note>
+				</notes></section>
+			<section id="5" aux="">Men wearing a dinner jacket or a suit</section>
+			<section id="7" aux="">Harlequins, clowns, pierrots, carnival characters or grotesque or freakish figures, gnomes, wizards</section>
+			<section id="8" aux="">Acrobats, athletes, dancers, jugglers, men engaging in sport (except <ref>2.1.2</ref>, <ref>2.1.12</ref>, <ref>2.1.14</ref>, <ref>2.1.20</ref> and <ref>2.1.21</ref>)</section>
+			<section id="9" aux="">Musicians, men with musical instruments, conductors of orchestra</section>
+			<section id="10" aux="">Nurses, doctors, dentists, laboratory personnel</section>
+			<section id="11" aux="">Butchers, chefs, waiters, pastrycooks</section>
+			<section id="12" aux="">Sailors, seamen, fishermen, pirates</section>
+			<section id="13" aux="">Peasants, workers in the fields</section>
+			<section id="14" aux="">Divers, frogmen</section>
+			<section id="15" aux="">Other professionals (men)<note>Including astronauts.</note></section>
+			<section id="20" aux="">Men mounted on or accompanied by a horse, a mule or a donkey</section>
+			<section id="21" aux="">Men mounted on animals or accompanied by animals (except <ref>2.1.20</ref>)</section>
+			<section id="22" aux="">Allegorical or mythological masculine personages</section>
+			<section id="25" aux="">Industrial workers and masons<note>Including builders, blacksmiths, stonemasons.</note></section>
+			<section id="26" aux="">Cavemen</section>
+			<section id="28" aux="">Nude men or men wearing underclothes, a bathing costume, or other light attire</section>
+			<section id="29" aux="">Men riding bicycles or motorcycles</section>
+			<section id="30" aux="">Other men</section>
+			<section id="32" aux="">Men holding umbrellas or walking sticks</section>
+			<section id="33" aux="">Men with hands on hips</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>2.1</ref></text>
+				<head>(associated with Principal Sections <ref>2.1.2</ref>-<ref>2.1.33</ref>)</head>
+				<auxiliary id="16">Shadows or silhouettes of men</auxiliary>
+				<auxiliary id="17">Men seated, kneeling or lying down</auxiliary>
+				<auxiliary id="18">Men drinking or eating</auxiliary>
+				<auxiliary id="19">Men smoking</auxiliary>
+				<auxiliary id="23">Men stylized<note>Including stick figures of men.</note></auxiliary>
+				<auxiliary id="24">Several men</auxiliary>
+				<auxiliary id="27">Santa Claus</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="WOMEN">
+			<section id="1" aux="">Heads, busts</section>
+			<section id="3" aux="">Nuns, nurses, doctors, dentists, laboratory personnel</section>
+			<section id="4" aux="">Women wearing either their traditional clothing, or a folk or historical costume<notes>
+					<note>Including, for example, cowgirls, native Americans, indigenous women, wearing their traditional clothing.</note>
+					<note>Not including women wearing a kimono, a sari or a djellaba (<ref>2.3.9</ref>).</note>
+				</notes></section>
+			<section id="5" aux="">Nude women or women wearing underclothes, a bathing costume, or other light attire</section>
+			<section id="7" aux="">Women wearing an evening dress, suit or jacket</section>
+			<section id="8" aux="">Women acrobats, athletes, women engaging in sport, women dancers, drum majorettes</section>
+			<section id="9" aux="">Women wearing a kimono, a sari, a djellaba</section>
+			<section id="10" aux="">Women wearing street clothes</section>
+			<section id="11" aux="">Women cooking or doing housework, waitresses</section>
+			<section id="12" aux="">Women doing agricultural work</section>
+			<section id="13" aux="">Women sewing, spinning or knitting</section>
+			<section id="14" aux="">Women with typewriters, computers or doing other office work</section>
+			<section id="15" aux="">Other professionals (women)<note>Including astronauts.</note></section>
+			<section id="20" aux="">Women mounted on or accompanied by a horse, a mule or a donkey</section>
+			<section id="21" aux="">Women mounted on animals or accompanied by animals (except <ref>2.3.20</ref>)</section>
+			<section id="22" aux="">Allegorical or mythological female personages, witches, grotesque women</section>
+			<section id="25" aux="">Armed women or women wearing armour or a uniform</section>
+			<section id="26" aux="">Musicians, women with musical instruments, conductors of orchestra</section>
+			<section id="28" aux="">Pregnant women</section>
+			<section id="29" aux="">Women riding bicycles or motorcycles</section>
+			<section id="30" aux="">Other women</section>
+			<section id="32" aux="">Women holding umbrellas or walking sticks</section>
+			<section id="33" aux="">Women with hands on hips</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>2.3</ref></text>
+				<head>Auxiliary Section Associated with Principal Section <ref>2.3.1</ref></head>
+				<auxiliary id="2">Heads in silhouette, without facial detail</auxiliary>
+				<head>Auxiliary Section Associated with Principal Section <ref>2.3.5</ref></head>
+				<auxiliary id="6">Women at their toilet, women putting on make-up</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>2.3.3</ref>-<ref>2.3.33</ref></head>
+				<auxiliary id="16">Shadows or silhouettes of women</auxiliary>
+				<auxiliary id="17">Women seated, kneeling or lying down</auxiliary>
+				<auxiliary id="18">Women drinking or eating</auxiliary>
+				<auxiliary id="19">Women smoking</auxiliary>
+				<auxiliary id="23">Women stylized<note>Including stick figures of women.</note></auxiliary>
+				<auxiliary id="24">Several women</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="CHILDREN">
+			<note>Not including adolescents, classified in divisions <ref>2.1</ref>, <ref>2.3</ref> or <ref>2.7</ref>.</note>
+			<section id="1">Heads, busts</section>
+			<section id="2" aux="">Boys</section>
+			<section id="3" aux="">Girls</section>
+			<section id="4" aux="">Children wearing either their traditional clothing, or a folk or historical costume<note>Including, for example, cowboys, native Americans, indigenous children, wearing their traditional clothing.</note></section>
+			<section id="5" aux="">Children in working costume or wearing a uniform</section>
+			<section id="6" aux="">Babies</section>
+			<section id="8" aux="">Children engaging in sport or playing</section>
+			<section id="20" aux="">Children with musical instruments</section>
+			<section id="21" aux="">Children with animals</section>
+			<section id="29" aux="">Children riding bicycles</section>
+			<section id="30" aux="">Other children</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>2.5</ref></text>
+				<head>(associated with Principal Sections <ref>2.5.2</ref>-<ref>2.5.30</ref>)</head>
+				<auxiliary id="17">Children seated, kneeling, lying down or on all fours</auxiliary>
+				<auxiliary id="18">Children drinking or eating</auxiliary>
+				<auxiliary id="19">Children crying</auxiliary>
+				<auxiliary id="22">Pairs of children of different sexes</auxiliary>
+				<auxiliary id="23">Children stylized<note>Including stick figures of children.</note></auxiliary>
+				<auxiliary id="24">Several children</auxiliary>
+				<auxiliary id="27">Shadows or silhouettes of children</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="MIXED GROUPS, SCENES">
+			<notes>
+				<note>A mixed group means a group of men, women and/or children. A group composed of men, of women or of children will be placed in the appropriate sections of divisions <ref>2.1</ref>, <ref>2.3</ref> or <ref>2.5</ref>.</note>
+				<note>However, any group, whatever its composition, which gives the impression of a scene will be placed in the appropriate sections of division <ref>2.7</ref>.</note>
+			</notes>
+			<section id="1">Heads or busts of man and woman (couple), heads or busts of adult and child</section>
+			<section id="2" aux="">Man and woman (couple)</section>
+			<section id="4" aux="">Man and woman (couple) wearing either their traditional clothing, or a folk or historical costume<note>Including, for example, cowboys, native Americans, indigenous people, wearing their traditional clothing.</note></section>
+			<section id="9">Woman (women) and baby (babies)</section>
+			<section id="10">Woman (women) and child (children)</section>
+			<section id="11">Man (men) and baby (babies), man (men) and child (children)</section>
+			<section id="12">A man and a woman with child (children) (family)</section>
+			<section id="13">Group sporting scenes</section>
+			<section id="14">Groups of workers in fields or forests<note>Includes all groups of workers in the open air, engaged in agriculture, horticulture or forestry.</note></section>
+			<section id="15">Other groups at work</section>
+			<section id="16">Theater, variety, concert or dancing scenes</section>
+			<section id="17">Travelling shows, fairs and fairgrounds, street scenes, groups with vehicle(s)</section>
+			<section id="18">Groups eating or drinking</section>
+			<section id="19">Indoor scenes, groups gathered around a table<note>Groups gathered around a table generally represent indoor scenes. However, they will be placed in this section in all cases, even if the group is out of doors.</note></section>
+			<section id="20">Battle scenes, military troops</section>
+			<section id="21">Groups mounted on or accompanied by animals (except <ref>2.7.13</ref>, <ref>2.7.14</ref>, <ref>2.7.17</ref> and <ref>2.7.20</ref>)</section>
+			<section id="23">Groups stylized, shadows or silhouettes of groups<note>Including groups of stick figures.</note></section>
+			<section id="25">Other groups or scenes</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>2.7</ref></text>
+				<head>(associated with Principal Sections <ref>2.7.2</ref>, <ref>2.7.4</ref>)</head>
+				<auxiliary id="5">Man and woman (couple) nude or wearing underclothes or other light attire</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="9" text="PARTS OF THE HUMAN BODY, SKELETONS, SKULLS">
+			<section id="1" aux="">Hearts<note>Including also hearts represented as a symbol or on playing cards.</note></section>
+			<section id="4">Eyes<note>Including eyes with or without eyebrows and eyes with tears.</note></section>
+			<section id="6">Ears</section>
+			<section id="7">Noses</section>
+			<section id="8">Lips, mouths, tongues</section>
+			<section id="10">Teeth, dentures</section>
+			<section id="12">Hair, locks of hair, wigs, beards, moustaches</section>
+			<section id="13">Fingernails, toenails<note>Including decorated nails.</note></section>
+			<section id="14" aux="">Hands, folded hands, fingers, handprints or fingerprints, arms</section>
+			<section id="19">Feet, toes, footprints or toe prints, legs</section>
+			<section id="21">Bodies or dummies without head or feet</section>
+			<section id="22">Skeletons, bones (except <ref>2.9.23</ref>)</section>
+			<section id="23">Skulls</section>
+			<section id="24">Lungs (respiratory system)</section>
+			<section id="25">Other parts of the human body<notes>
+					<note>Including human or animal sperm.</note>
+					<note>Not including heads, which will be placed in the appropriate sections of divisions <ref>2.1</ref>, <ref>2.3</ref>, <ref>2.5</ref> or <ref>2.7</ref>.</note>
+				</notes></section>
+			<section id="26">Brains</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>2.9</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>2.9.1</ref></head>
+				<auxiliary id="2">Several hearts, juxtaposed, tangential or intersecting</auxiliary>
+				<auxiliary id="3">Incomplete hearts</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>2.9.14</ref></head>
+				<auxiliary id="15">Open hands (palm or back)</auxiliary>
+				<auxiliary id="16">Hands joined in handshake</auxiliary>
+				<auxiliary id="17">Handprints or fingerprints</auxiliary>
+				<auxiliary id="18">Fists</auxiliary>
+				<auxiliary id="20">Thumbs up or thumbs down</auxiliary>
+				<auxiliary id="27">Finger gestures, raised or pointing fingers</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="3" text="ANIMALS">
+		<notes>
+			<note>Heads of quadrupeds and of quadrumana will be placed in the appropriate sections of divisions <ref>3.1</ref> to <ref>3.5</ref> and not in <ref>3.6.25</ref>.</note>
+			<note>Written or typographical matter representing an animal is classified under <ref>27.3.3</ref>.</note>
+		</notes>
+		<division id="1" text="QUADRUPEDS (SERIES I (FELINES, CANINES, BEARS))">
+			<section id="1" aux="">Lions</section>
+			<section id="4" aux="">Tigers or other large felines</section>
+			<section id="6" aux="">Cats or other small felines</section>
+			<section id="8" aux="">Dogs, wolves, foxes</section>
+			<section id="14" aux="">Bears, koalas, wombats</section>
+			<section id="15" aux="">Pandas</section>
+			<section id="16">Heads of animals of Series I</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>3.1</ref></text>
+				<head>Auxiliary Section Associated with Principal Section <ref>3.1.1</ref></head>
+				<auxiliary id="2">Heraldic lions</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>3.1.8</ref></head>
+				<auxiliary id="9">Boxers, bulldogs</auxiliary>
+				<auxiliary id="10">Saint Bernards</auxiliary>
+				<auxiliary id="11">Poodles</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>3.1.1</ref>-<ref>3.1.15</ref></head>
+				<auxiliary id="20">Animals of Series I rearing</auxiliary>
+				<auxiliary id="21">Animals of Series I bounding</auxiliary>
+				<auxiliary id="22">Animals of Series I with forepaw(s) resting on an escutcheon or other object</auxiliary>
+				<auxiliary id="23">Animals of Series I facing each other</auxiliary>
+				<auxiliary id="24">Animals of Series I stylized, in shadow or in silhouette</auxiliary>
+				<auxiliary id="25">Animals of Series I in costume or personified</auxiliary>
+				<auxiliary id="26">Animals of Series I standing</auxiliary>
+				<auxiliary id="27">Animals of Series I lying down</auxiliary>
+				<auxiliary id="28">Animals of Series I sitting down</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="2" text="QUADRUPEDS (SERIES II (ANIMALS SUCH AS ELEPHANTS, GIRAFFES, CAMELS, HIPPOPOTAMUS))">
+			<section id="1" aux="">Elephants, mammoths</section>
+			<section id="7" aux="">Hippopotamus, rhinoceros</section>
+			<section id="9" aux="">Giraffes</section>
+			<section id="11" aux="">Okapis</section>
+			<section id="13" aux="">Camels, dromedaries, llamas, alpacas, vicuñas</section>
+			<section id="15">Heads of animals of Series II</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>3.2</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>3.2.1</ref></head>
+				<auxiliary id="3">Elephants or mammoths facing front</auxiliary>
+				<auxiliary id="4">Two elephants facing each other</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>3.2.1</ref>-<ref>3.2.13</ref></head>
+				<auxiliary id="24">Animals of Series II stylized, in shadow or in silhouette</auxiliary>
+				<auxiliary id="25">Animals of Series II in costume or personified</auxiliary>
+				<auxiliary id="26">Animals of Series II standing</auxiliary>
+				<auxiliary id="27">Animals of Series II lying down</auxiliary>
+				<auxiliary id="28">Animals of Series II sitting down</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="QUADRUPEDS (SERIES III (EQUINE ANIMALS))">
+			<section id="1" aux="">Horses, mules</section>
+			<section id="2" aux="">Donkeys</section>
+			<section id="3" aux="">Zebras</section>
+			<section id="15">Heads of animals of Series III</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>3.3</ref></text>
+				<head>(associated with Principal Sections <ref>3.3.1</ref>-<ref>3.3.3</ref>)</head>
+				<auxiliary id="17">Animals of Series III rearing, bounding</auxiliary>
+				<auxiliary id="24">Animals of Series III stylized, in shadow or in silhouette</auxiliary>
+				<auxiliary id="25">Animals of Series III in costume or personified</auxiliary>
+				<auxiliary id="26">Animals of Series III standing</auxiliary>
+				<auxiliary id="27">Animals of Series III lying down</auxiliary>
+				<auxiliary id="28">Animals of Series III sitting down</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="4" text="QUADRUPEDS (SERIES IV (BOVINES, CERVIDS, GOATS, PIGS))">
+			<section id="1" aux="">Bovines</section>
+			<section id="7" aux="">Deer, stags, elk, reindeer, fawns, antelopes</section>
+			<section id="11" aux="">Goats, sheep, mouflons, chamois</section>
+			<section id="12">Heads of animals of Series IV, without horns (except <ref>3.4.20</ref>)</section>
+			<section id="13" aux="">Heads of animals of Series IV, with horns</section>
+			<section id="18" aux="">Pigs, boars, warthogs</section>
+			<section id="20">Heads of pigs or of boars</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>3.4</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>3.4.1</ref></head>
+				<auxiliary id="2">Cows, calves</auxiliary>
+				<auxiliary id="4">Bisons, bulls</auxiliary>
+				<auxiliary id="5">Other bovines</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>3.4.13</ref></head>
+				<auxiliary id="14">Heads of stags</auxiliary>
+				<auxiliary id="15">Heads of stags with cross between antlers</auxiliary>
+				<auxiliary id="16">Heads of elk</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>3.4.1</ref>-<ref>3.4.11</ref>, <ref>3.4.18</ref></head>
+				<auxiliary id="22">Animals of Series IV bounding, galloping</auxiliary>
+				<auxiliary id="23">Animals of Series IV charging (attacking)</auxiliary>
+				<auxiliary id="24">Animals of Series IV stylized, in shadow or in silhouette</auxiliary>
+				<auxiliary id="25">Animals of Series IV in costume or personified</auxiliary>
+				<auxiliary id="26">Animals of Series IV standing</auxiliary>
+				<auxiliary id="27">Animals of Series IV lying down</auxiliary>
+				<auxiliary id="28">Animals of Series IV sitting down</auxiliary>
+				<auxiliary id="29">Animals of Series IV with forehoof(s) resting on an escutcheon or other object</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="QUADRUPEDS (SERIES V), QUADRUMANA">
+			<section id="1" aux="">Rabbits, hares</section>
+			<section id="3" aux="">Squirrels</section>
+			<section id="5" aux="">Beavers, marmots, badgers, martens, mink, wolverines, raccoons, skunks, armadillos</section>
+			<section id="6" aux="">Ornithorhynchus (duck-billed platypuses)</section>
+			<section id="7" aux="">Rats, mice, moles, hamsters</section>
+			<section id="9" aux="">Hedgehogs, porcupines</section>
+			<section id="11" aux="">Pangolins, anteaters</section>
+			<section id="15" aux="">Kangaroos</section>
+			<section id="17" aux="">Other quadrupeds belonging to Series I to V</section>
+			<section id="19" aux="">Monkeys, apes, orang-utans and other quadrumana</section>
+			<section id="20">Heads of animals of Series V</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>3.5</ref></text>
+				<head>(associated with Principal Sections <ref>3.5.1</ref>-<ref>3.5.19</ref>)</head>
+				<auxiliary id="24">Animals of Series V stylized, in shadow or in silhouette</auxiliary>
+				<auxiliary id="25">Animals of Series V in costume or personified</auxiliary>
+				<auxiliary id="26">Animals of Series V standing</auxiliary>
+				<auxiliary id="27">Animals of Series V lying down</auxiliary>
+				<auxiliary id="28">Animals of Series V sitting down</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="6" text="PARTS OF THE BODIES, SKELETONS, SKULLS OF QUADRUPEDS OR OF QUADRUMANA">
+			<section id="1" aux="">Parts of the bodies of quadrupeds or of quadrumana, skeletons, skulls</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>3.6</ref></text>
+				<head>(associated with Principal Section <ref>3.6.1</ref>)</head>
+				<auxiliary id="3">Paws, feet, pawprints, footprints</auxiliary>
+				<auxiliary id="5">Skeletons, bones, skulls of quadrupeds or of quadrumana</auxiliary>
+				<auxiliary id="6">Horns</auxiliary>
+				<auxiliary id="7">Eyes of quadrupeds or of quadrumana</auxiliary>
+				<auxiliary id="11">Hides, furs, skins</auxiliary>
+				<auxiliary id="25">Other parts of the bodies of quadrupeds or of quadrumana<note>Not including heads, which will be placed in the appropriate sections of divisions <ref>3.1</ref> to <ref>3.5</ref>.</note></auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="BIRDS, BATS">
+			<section id="1" aux="">Eagles, falcons, vultures, condors</section>
+			<section id="3" aux="">Cocks, hens, chickens</section>
+			<section id="4" aux="">Turkeys, pheasants, peacocks, hoopoes</section>
+			<section id="5" aux="">Owls</section>
+			<section id="6" aux="">Ducks, geese, swans</section>
+			<section id="7" aux="">Storks, herons, cranes, flamingos or other waders</section>
+			<section id="8" aux="">Penguins</section>
+			<section id="9" aux="">Albatross, cormorants, gulls, pelicans</section>
+			<section id="10" aux="">Swallows</section>
+			<section id="11" aux="">Doves, pigeons, turtle-doves</section>
+			<section id="12" aux="">Jackdaws, crows, rooks, magpies</section>
+			<section id="13" aux="">Sparrows or other passerine birds</section>
+			<section id="14" aux="">Ostriches, emus</section>
+			<section id="15" aux="">Parrots, budgerigars, toucans</section>
+			<section id="16" aux="">Birds in flight or with outspread wings</section>
+			<section id="17">Wings, stylized or not<notes>
+					<note>Including wings constituting a symbol or an emblem.</note>
+					<note>Not including wheels or wheel segments with wings (<ref>15.7.17</ref>), staves with wings (<ref>24.11.3</ref>) and Mercury's helmet (with wings) (<ref>24.11.14</ref>).</note>
+				</notes></section>
+			<section id="18" aux="">Kiwis (apteryx)</section>
+			<section id="19">Heads of birds, parts of birds, feathers, footprints, skeletons of birds</section>
+			<section id="20">Nests, bird cages<note>Including nests with eggs. Eggs alone are classified in <ref>8.7.11</ref>.</note></section>
+			<section id="21" aux="">Other birds</section>
+			<section id="22" aux="">Hummingbirds</section>
+			<section id="23" aux="">Bats</section>
+			<section id="26" aux="">Groups of birds or bats</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>3.7</ref></text>
+				<head>Auxiliary Section Associated with Principal Section <ref>3.7.1</ref></head>
+				<auxiliary id="2">Heraldic eagles</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>3.7.1</ref>-<ref>3.7.16</ref>, <ref>3.7.18</ref>, <ref>3.7.21</ref>-<ref>3.7.23</ref>, <ref>3.7.26</ref></head>
+				<auxiliary id="24">Birds or bats stylized, in shadow or in silhouette</auxiliary>
+				<auxiliary id="25">Birds or bats in costume or personified</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="9" text="AQUATIC ANIMALS, SCORPIONS">
+			<note>Not including aquatic animals of divisions <ref>3.7</ref>, <ref>3.11</ref> or <ref>3.13</ref>.</note>
+			<section id="1" aux="">Fish, animals of fish-like form</section>
+			<section id="13">Heads, parts of fish and/or other aquatic animals, skeletons<note>Including shark jaws and shark teeth, octopus tentacles.</note></section>
+			<section id="14" aux="">Sea horses</section>
+			<section id="15" aux="">Inkfish, octopuses</section>
+			<section id="16" aux="">Crustaceans (crabs, shrimps, crayfish, lobsters), scorpions</section>
+			<section id="17" aux="">Starfish</section>
+			<section id="18" aux="">Shellfish (oysters, mussels, conches, other shellfish), shells of shellfish<note>Not including snails (<ref>3.11.7</ref>).</note></section>
+			<section id="19" aux="">Coral, coral reef</section>
+			<section id="20" aux="">Jellyfish</section>
+			<section id="21" aux="">Groups of aquatic animals of division <ref>3.9</ref>, of different kinds (except <ref>3.9.1</ref>)</section>
+			<section id="22" aux="">Aquariums, terrariums or vivariums containing animals of division <ref>3.9</ref></section>
+			<section id="23" aux="">Other aquatic animals</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>3.9</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>3.9.1</ref></head>
+				<auxiliary id="2">Squali (sharks)</auxiliary>
+				<auxiliary id="3">Cetaceans (sperm whales, whales, orcs, grampus, killer whales)</auxiliary>
+				<auxiliary id="4">Dolphins</auxiliary>
+				<auxiliary id="5">Swordfish, narwhal, sawfish</auxiliary>
+				<auxiliary id="6">Ornamental fish<note>Including goldfish.</note></auxiliary>
+				<auxiliary id="7">Flat fish (sunfish, rays, dabs)</auxiliary>
+				<auxiliary id="8">Snake-like (eels or others)</auxiliary>
+				<auxiliary id="10">Other fish</auxiliary>
+				<auxiliary id="11">Fish in their element or represented as such</auxiliary>
+				<auxiliary id="12">Groups of fish, or of animals of fish-like form, of different kinds</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>3.9.1</ref>, <ref>3.9.14</ref>-<ref>3.9.23</ref></head>
+				<auxiliary id="24">Animals of division <ref>3.9</ref> stylized</auxiliary>
+				<auxiliary id="25">Animals of division <ref>3.9</ref> in costume or personified</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="11" text="REPTILES, AMPHIBIA, SNAILS, SEALS, SEA LIONS">
+			<section id="1" aux="">Serpents</section>
+			<section id="6" aux="">Worms</section>
+			<section id="7" aux="">Snails, slugs</section>
+			<section id="9" aux="">Alligators, caymans, crocodiles</section>
+			<section id="10" aux="">Chameleons, lizards, salamanders</section>
+			<section id="11" aux="">Tortoises</section>
+			<section id="12" aux="">Toads, frogs, tadpoles</section>
+			<section id="17" aux="">Seals, sea lions</section>
+			<section id="21" aux="">Groups of animals of division <ref>3.11</ref>, of different kinds</section>
+			<section id="22" aux="">Terrariums or vivariums containing animals of division <ref>3.11</ref></section>
+			<section id="23" aux="">Other animals belonging to division <ref>3.11</ref></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>3.11</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>3.11.1</ref></head>
+				<auxiliary id="2">Serpent and cup (symbol of pharmacy)</auxiliary>
+				<auxiliary id="3">Serpent(s) and staff (symbol of medicine)</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>3.11.1</ref>-<ref>3.11.23</ref></head>
+				<auxiliary id="24">Animals of division <ref>3.11</ref> stylized</auxiliary>
+				<auxiliary id="25">Animals of division <ref>3.11</ref> in costume or personified</auxiliary>
+				<auxiliary id="26">Heads, parts of animals of division <ref>3.11</ref>, skeletons</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="13" text="INSECTS, SPIDERS, MICRO-ORGANISMS">
+			<section id="1">Butterflies</section>
+			<section id="2" aux="">Insects (except <ref>3.13.1</ref>), spiders</section>
+			<section id="5" aux="">Beehives, cells of honeycombs</section>
+			<section id="20">Micro-organisms</section>
+			<section id="21" aux="">Groups of insects, spiders or micro-organisms, of different kinds</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>3.13</ref></text>
+				<head>Auxiliary Section Associated with Principal Sections <ref>3.13.2</ref>, <ref>3.13.5</ref></head>
+				<auxiliary id="4">Bees, wasps, bumblebees</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>3.13.2</ref></head>
+				<auxiliary id="6">Dragonflies</auxiliary>
+				<auxiliary id="7">Flies, mosquitoes</auxiliary>
+				<auxiliary id="8">Spiders, spider webs</auxiliary>
+				<auxiliary id="9">Ladybirds</auxiliary>
+				<auxiliary id="10">Beetles</auxiliary>
+				<auxiliary id="11">Cockroaches</auxiliary>
+				<auxiliary id="12">Cicadas, crickets, locusts, grasshoppers</auxiliary>
+				<auxiliary id="16">Ants</auxiliary>
+				<auxiliary id="17">Lice and aphides</auxiliary>
+				<auxiliary id="18">Caterpillars, silkworms</auxiliary>
+				<auxiliary id="19">Cocoons of silkworms, chrysalises</auxiliary>
+				<auxiliary id="23">Other insects</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>3.13.2</ref>, <ref>3.13.5</ref>, <ref>3.13.21</ref></head>
+				<auxiliary id="24">Insects or spiders stylized</auxiliary>
+				<auxiliary id="25">Insects or spiders in costume or personified</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="15" text="OTHER ANIMALS; LARGE PREHISTORIC ANIMALS, DINOSAURS">
+			<note>Not including fabulous animals of divisions <ref>4.3</ref> and <ref>4.7</ref>.</note>
+		</division>
+		<division id="17" text="GROUPS OF ANIMALS CLASSIFIED IN DIFFERENT DIVISIONS OF CATEGORY 3"/>
+	</category>
+	<category id="4" text="SUPERNATURAL, FABULOUS, FANTASTIC OR UNIDENTIFIABLE BEINGS">
+		<note>Not including human beings and fantastic animals composed of letters or figures and classified in the appropriate sections of division <ref>27.3</ref>.</note>
+		<division id="1" text="WINGED OR HORNED PERSONAGES">
+			<section id="1">Winged human heads</section>
+			<section id="2">Winged children (cherubs, cupids)</section>
+			<section id="3">Other winged personages (except <ref>4.1.4</ref>)</section>
+			<section id="4">Devils or other horned personages, with or without wings</section>
+			<section id="5">Heads of devils or horned personages</section>
+			<section id="25">Groups of winged or horned personages classified in different sections of division <ref>4.1</ref></section>
+		</division>
+		<division id="2" text="BEINGS PARTLY HUMAN AND PARTLY ANIMAL">
+			<section id="1" aux="">Centaurs</section>
+			<section id="5">Sphinx</section>
+			<section id="8">Tritons</section>
+			<section id="11">Sirens, naiads</section>
+			<section id="20">Other beings partly human and partly animal</section>
+			<section id="25">Groups of beings classified in different sections of division <ref>4.2</ref></section>
+			<auxiliaries>
+				<text>Auxiliary Section of Division <ref>4.2</ref></text>
+				<head>(associated with Principal Section <ref>4.2.1</ref>)</head>
+				<auxiliary id="2">Centaurs with bow, arrow(s) or lance</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="FABULOUS ANIMALS">
+			<section id="1">Winged lions, griffons</section>
+			<section id="3">Dragons</section>
+			<section id="5">Winged horses (Pegasus)</section>
+			<section id="7">Other winged quadrupeds</section>
+			<section id="9">Unicorns</section>
+			<section id="10">Monsters with several heads</section>
+			<section id="11">Yetis, Abominable Snowmen</section>
+			<section id="19">Heads of fabulous animals</section>
+			<section id="20">Phoenixes, other fabulous animals</section>
+			<section id="25">Groups of fabulous animals classified in different sections of division <ref>4.3</ref></section>
+		</division>
+		<division id="5" text="PLANTS, OBJECTS OR GEOMETRICAL FIGURES REPRESENTING A PERSONAGE OR AN ANIMAL; MASKS OR FANTASTIC OR UNIDENTIFIABLE HEADS">
+			<section id="1">Personified plants, combinations of plants representing a personage</section>
+			<section id="2">Personified objects, combinations of objects representing a personage</section>
+			<section id="3">Personified geometrical figures or solids, combinations of geometrical figures or solids representing a personage</section>
+			<section id="4">Robots of human appearance</section>
+			<section id="5">Other unidentifiable personifications, humanoids, other fantastic beings of human appearance<notes>
+					<note>Including snowmen, scarecrows, ghosts and genies.</note>
+					<note>Not including gnomes (<ref>2.1.7</ref>), allegorical or mythological personages (<ref>2.1.22</ref> or <ref>2.3.22</ref>), winged or horned creatures classified in division <ref>4.1</ref>.</note>
+				</notes></section>
+			<section id="7">Smiley faces</section>
+			<section id="11">Plants or combinations of plants representing an animal</section>
+			<section id="12">Objects or combinations of objects representing an animal</section>
+			<section id="13">Geometrical figures or solids or combinations of geometrical figures or solids representing an animal</section>
+			<section id="14">Robots having the appearance of animals</section>
+			<section id="15">Other forms representing an unidentifiable animal, other fantastic beings having the appearance of animals<note>Not including fabulous animals classified in division <ref>4.3</ref>.</note></section>
+			<section id="21">Masks or fanciful or unidentifiable heads</section>
+		</division>
+		<division id="7" text="GROUPS OF FIGURATIVE ELEMENTS CLASSIFIED IN DIFFERENT DIVISIONS OF CATEGORY 4"/>
+	</category>
+	<category id="5" text="PLANTS">
+		<division id="1" text="TREES, BUSHES">
+			<section id="1" aux="">Trees or bushes of triangular shape, conical shape (pointed at top), or "candle-flame" shape (firs, cypresses, etc.)</section>
+			<section id="2" aux="">Trees or bushes of oblong shape (poplars)</section>
+			<section id="3" aux="">Trees or bushes of some other shape</section>
+			<section id="4" aux="">Trees or bushes without leaves</section>
+			<section id="9" aux="">Groups of trees or of bushes of different shapes</section>
+			<section id="19">Vine stocks, stumps</section>
+			<section id="20">Trunks of trees without branches</section>
+			<section id="21">Large branches, branches without leaves or without needles</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>5.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>5.1.1</ref>-<ref>5.1.4</ref></head>
+				<auxiliary id="5">One tree or one bush</auxiliary>
+				<auxiliary id="6">Two trees or two bushes</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>5.1.1</ref>-<ref>5.1.9</ref></head>
+				<auxiliary id="7">Three trees or three bushes</auxiliary>
+				<auxiliary id="8">More than three trees or three bushes, thickets, copses<note>When the group of trees represented becomes a forest, it will be placed in <ref>6.19.1</ref>.</note></auxiliary>
+				<auxiliary id="13">Trees or bushes with roots</auxiliary>
+				<auxiliary id="16">Trees or bushes in stylized form</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>5.1.1</ref>, <ref>5.1.3</ref>, <ref>5.1.9</ref></head>
+				<auxiliary id="10">Conifers</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>5.1.1</ref>-<ref>5.1.3</ref>, <ref>5.1.9</ref></head>
+				<auxiliary id="11">Deciduous trees</auxiliary>
+				<auxiliary id="15">Trees or bushes in blossom or bearing fruit</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>5.1.3</ref>, <ref>5.1.9</ref></head>
+				<auxiliary id="12">Palm trees, banana trees</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>5.1.3</ref>-<ref>5.1.9</ref></head>
+				<auxiliary id="14">Climbing bushes</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="LEAVES, NEEDLES, BRANCHES WITH LEAVES OR NEEDLES">
+			<section id="1" aux="">Tobacco leaves</section>
+			<section id="2" aux="">Oak leaves</section>
+			<section id="3" aux="">Holly leaves</section>
+			<section id="4" aux="">Vine leaves (except <ref>5.3.19</ref>), plane leaves, maple leaves</section>
+			<section id="5" aux="">Leaves of chestnut trees</section>
+			<section id="6" aux="">Trefoils, quatrefoils<note>Including trefoils and quatrefoils represented as symbols or appearing on playing cards.</note></section>
+			<section id="7" aux="">Ferns, palms</section>
+			<section id="8" aux="">Wisteria leaves or acacia leaves</section>
+			<section id="9" aux="">Ginkgo leaves</section>
+			<section id="11" aux="">Other leaves</section>
+			<section id="16">More than four leaves, scattered leaves, bunches of leaves<note>Not including surfaces or backgrounds covered with a repeated figurative element composed of leaves (<ref>25.7.25</ref>).</note></section>
+			<section id="17">Olive branches, with or without fruit</section>
+			<section id="18">Mistletoe sprigs</section>
+			<section id="19">Vine shoots<note>Not including decorations of vine branches (<ref>5.13.6</ref>).</note></section>
+			<section id="20">Other branches with leaves, with or without fruit</section>
+			<section id="22">Needles, branches with needles</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>5.3</ref></text>
+				<head>(associated with Principal Sections <ref>5.3.1</ref>-<ref>5.3.11</ref> )</head>
+				<auxiliary id="13">Stylized leaves</auxiliary>
+				<auxiliary id="14">One leaf</auxiliary>
+				<auxiliary id="15">Two to four leaves</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="FLOWERS, BLOSSOMS">
+			<note>Including heraldic flowers.</note>
+			<section id="1" aux="">Roses</section>
+			<section id="2" aux="">Lilies, crocus (saffron flowers)</section>
+			<section id="3" aux="">Tulips, magnolias</section>
+			<section id="4" aux="">Marguerites, sunflowers, daisies</section>
+			<section id="5" aux="">Carnations</section>
+			<section id="6" aux="">Pansies</section>
+			<section id="7" aux="">Lilac or other flowers growing in vertical clusters</section>
+			<section id="8" aux="">Wisteria or other flowers growing in drooping clusters</section>
+			<section id="10" aux="">Edelweiss</section>
+			<section id="11" aux="">Gentians</section>
+			<section id="12" aux="">Thistles</section>
+			<section id="13" aux="">Poppies</section>
+			<section id="14" aux="">Chrysanthemums</section>
+			<section id="15" aux="">Orchids</section>
+			<section id="16" aux="">Lotus flowers</section>
+			<section id="17" aux="">Poinsettias</section>
+			<section id="18" aux="">Umbellate flowers</section>
+			<section id="19" aux="">Other flowers, blossoms<notes>
+					<note>Including flowers or blossoms of trees (cherry trees, peach trees, apple trees) and of bushes.</note>
+					<note>Including flowers of protea and strelitzia.</note>
+				</notes></section>
+			<section id="23" aux="">Groups of flowers of different kinds, bunches, sheaves or baskets of flowers, flower beds, scattered flowers</section>
+			<section id="24" aux="">Flower petals</section>
+			<section id="25" aux="">Pistils and stamens of flowers</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>5.5</ref></text>
+				<head>Auxiliary Section Associated with Principal Sections <ref>5.5.1</ref>-<ref>5.5.25</ref></head>
+				<auxiliary id="20">Stylized flowers</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>5.5.1</ref>-<ref>5.5.19</ref></head>
+				<auxiliary id="21">One flower</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>5.5.1</ref>-<ref>5.5.6</ref>, <ref>5.5.10</ref>-<ref>5.5.16</ref>, <ref>5.5.19</ref></head>
+				<auxiliary id="22">Several flowers (except <ref>5.5.7</ref>, <ref>5.5.8</ref>, <ref>5.5.18</ref> and <ref>5.5.23</ref>)<note>Not including surfaces or backgrounds covered with a repeated figurative element composed of flowers (<ref>25.7.25</ref>).</note></auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="GRAIN, SEEDS, FRUITS">
+			<section id="1">Grain, seeds<note>Not including coffee beans (<ref>5.7.27</ref>).</note></section>
+			<section id="2">Ears of cereals (wheat, rye, barley, etc.), ears of maize, ears of sorghum, panicles of cereals (oats, rice, etc.)</section>
+			<section id="5">Sheaves of cereals</section>
+			<section id="6" aux="">Shell or husk fruits (almonds, peanuts, cocoa beans, walnuts, coconuts, hazelnuts, etc.)</section>
+			<section id="7" aux="">Cupulate fruits (sweet chestnuts, edible chestnuts, acorns, etc.)</section>
+			<section id="8" aux="">Strawberries, raspberries, blackberries</section>
+			<section id="9" aux="">Kiwis, currants and other berries</section>
+			<section id="10" aux="">Grapes (single specimens or bunches)</section>
+			<section id="11" aux="">Oranges, mandarines or tangerines, grapefruit</section>
+			<section id="12" aux="">Lemons</section>
+			<section id="13" aux="">Apples</section>
+			<section id="14" aux="">Stone fruits (apricots, peaches, prunes, plums, dates, mangos, litchis, loquats, etc.) (except <ref>5.7.16</ref> and <ref>5.7.19</ref>)</section>
+			<section id="15" aux="">Pears</section>
+			<section id="16" aux="">Cherries</section>
+			<section id="17" aux="">Pineapples</section>
+			<section id="18" aux="">Bananas</section>
+			<section id="19" aux="">Olives</section>
+			<section id="20" aux="">Melons, water melons</section>
+			<section id="21" aux="">Other fruits (except <ref>5.7.9</ref>)<note>Including cotton bolls.</note></section>
+			<section id="24" aux="">Groups of fruits of different kinds</section>
+			<section id="25" aux="">Bowls or baskets of fruit</section>
+			<section id="26" aux="">Fruits in jars</section>
+			<section id="27">Coffee beans</section>
+			<section id="28" aux="">Avocados</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>5.7</ref></text>
+				<head>Auxiliary Section Associated with Principal Sections <ref>5.7.6</ref>-<ref>5.7.26</ref>, <ref>5.7.28</ref></head>
+				<auxiliary id="22">Open fruits, slices or quarters of fruit</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>5.7.6</ref>-<ref>5.7.21</ref>, <ref>5.7.28</ref></head>
+				<auxiliary id="23">One fruit</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="9" text="VEGETABLES">
+			<section id="1" aux="">Carrots</section>
+			<section id="3" aux="">Potatoes, other tubers</section>
+			<section id="6" aux="">Onions, bulbs<note>Including garlic.</note></section>
+			<section id="8" aux="">Leeks</section>
+			<section id="10" aux="">Asparagus</section>
+			<section id="12" aux="">Cabbages, lettuce, chicory<note>Not including lettuce prepared for immediate consumption (<ref>8.7.7</ref>).</note></section>
+			<section id="14" aux="">Gourds</section>
+			<section id="15" aux="">Aubergines, cucumbers, gherkins, sweet peppers</section>
+			<section id="17" aux="">Tomatoes</section>
+			<section id="19" aux="">Beans, peas, lentils</section>
+			<section id="21" aux="">Other vegetables</section>
+			<section id="24" aux="">Groups of vegetables of different kinds</section>
+			<section id="25" aux="">Baskets of vegetables</section>
+			<section id="26" aux="">Vegetables in jars</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>5.9</ref></text>
+				<head>Auxiliary Section Associated with Principal Sections <ref>5.9.1</ref>-<ref>5.9.26</ref></head>
+				<auxiliary id="22">Open vegetables, slices or quarters of vegetables</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>5.9.1</ref>-<ref>5.9.21</ref></head>
+				<auxiliary id="23">One vegetable</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="11" text="OTHER PLANTS">
+			<section id="1" aux="">Algae, seaweeds and other plants</section>
+			<section id="10">Other seedlings or germinated seeds</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>5.11</ref></text>
+				<head>(associated with Principal Section <ref>5.11.1</ref>)</head>
+				<auxiliary id="2">Roots, radicles, ginsengs</auxiliary>
+				<auxiliary id="3">Mosses, lichens</auxiliary>
+				<auxiliary id="5">Mushrooms</auxiliary>
+				<auxiliary id="9">Potato seedlings</auxiliary>
+				<auxiliary id="11">Grasses</auxiliary>
+				<auxiliary id="13">Bamboo, reeds, sugar canes, maize canes, vanilla pods<note>Including bamboo shoots.</note></auxiliary>
+				<auxiliary id="14">Cotton plants</auxiliary>
+				<auxiliary id="15">Cones, fir cones, hop cones</auxiliary>
+				<auxiliary id="17">Agaves, aloes</auxiliary>
+				<auxiliary id="18">Prickly pears</auxiliary>
+				<auxiliary id="19">Cactus</auxiliary>
+				<auxiliary id="23">Plants in pots, in ornamental stands, in window-boxes or in tubs</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="13" text="DECORATIONS MADE OF PLANTS">
+			<section id="1">Crowns of leaves, of flowers or of fruits</section>
+			<section id="3">Crossed palms</section>
+			<section id="4">Crossed branches</section>
+			<section id="6">Decorations of vine branches<note>Not including vine shoots (<ref>5.3.19</ref>).</note></section>
+			<section id="7" aux="">Garlands, bands, borders or frames made of plants (except <ref>5.13.6</ref>)</section>
+			<section id="15">Christmas trees, branches of Christmas trees</section>
+			<section id="25">Other decorations made of plants<note>Not including bunches of leaves (<ref>5.3.16</ref>), bunches, sheaves or baskets of flowers (<ref>5.5.23</ref>), bowls or baskets of fruits (<ref>5.7.25</ref>) and surfaces or backgrounds covered with repeated figurative elements composed of plants (<ref>25.7.25</ref>).</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>5.13</ref></text>
+				<head>(associated with Principal Section <ref>5.13.7</ref>)</head>
+				<auxiliary id="8">Garlands, bands, borders or frames made of leaves</auxiliary>
+				<auxiliary id="9">Garlands, bands, borders or frames made of flowers</auxiliary>
+				<auxiliary id="10">Garlands, bands, borders or frames made of fruits</auxiliary>
+				<auxiliary id="11">Garlands, bands, borders or frames made of other plants</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="6" text="LANDSCAPES">
+		<division id="1" text="MOUNTAINS, ROCKS, GROTTOES">
+			<section id="1">Crags, rocks, walls of rocks<notes>
+					<note>Including rock formations like pinnacle rocks and fairy chimneys.</note>
+					<note>Not including reefs (<ref>6.3.1</ref>).</note>
+				</notes></section>
+			<section id="2" aux="">Mountains, mountain landscapes</section>
+			<section id="3" aux="">Volcanoes</section>
+			<section id="7">Grottoes</section>
+			<auxiliaries>
+				<text>Auxiliary Section of Division <ref>6.1</ref></text>
+				<head>(associated with Principal Sections <ref>6.1.2</ref>, <ref>6.1.3</ref>)</head>
+				<auxiliary id="4">Mountains or volcanoes stylized</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="LANDSCAPES WITH WATER, RIVER OR STREAM">
+			<note>Not including urban landscapes or village scenes with water, river or stream (<ref>6.7.11</ref>).</note>
+			<section id="1" aux="">Lacustrine or maritime scenes</section>
+			<section id="11" aux="">Landscapes with running water</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>6.3</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>6.3.1</ref></head>
+				<auxiliary id="2">Beaches, coasts, bays</auxiliary>
+				<auxiliary id="3">Islands, reefs</auxiliary>
+				<auxiliary id="4">Open sea, stretches of water without shores</auxiliary>
+				<auxiliary id="5">Lakes or seas with mountains around or in the background</auxiliary>
+				<auxiliary id="6">Harbors</auxiliary>
+				<auxiliary id="10">Other lacustrine or maritime scenes</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>6.3.11</ref></head>
+				<auxiliary id="12">Springs, landscapes with spring(s)</auxiliary>
+				<auxiliary id="13">Waterfalls, landscapes with waterfall(s)</auxiliary>
+				<auxiliary id="14">Rivers, streams, rapids, torrents, with or without landscape</auxiliary>
+				<auxiliary id="20">Other landscapes with running water</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="6" text="DESERT OR TROPICAL-TYPE LANDSCAPES">
+			<section id="1" aux="">Desert landscapes or landscapes with very sparse vegetation</section>
+			<section id="2" aux="">Oases</section>
+			<section id="25" aux="">Other tropical-type landscapes</section>
+			<auxiliaries>
+				<text>Auxiliary Section of Division <ref>6.6</ref></text>
+				<head>(associated with Principal Sections <ref>6.6.1</ref>-<ref>6.6.25</ref>)</head>
+				<auxiliary id="3">Other landscapes with palm trees</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="URBAN LANDSCAPES OR VILLAGE SCENES">
+			<section id="1">Streets</section>
+			<section id="2">Squares</section>
+			<section id="4" aux="">Built-up areas</section>
+			<section id="11">Urban landscapes or village scenes with water, river or stream</section>
+			<section id="25">Other urban landscapes or village scenes</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>6.7</ref></text>
+				<head>(associated with Principal Section <ref>6.7.4</ref>)</head>
+				<auxiliary id="5">Built-up areas composed of skyscrapers</auxiliary>
+				<auxiliary id="6">Built-up areas composed of flat-roofed houses</auxiliary>
+				<auxiliary id="7">Built-up areas composed of huts</auxiliary>
+				<auxiliary id="8">Built-up areas composed of rural constructions</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="19" text="OTHER LANDSCAPES">
+			<section id="1" aux="">Other landscapes</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>6.19</ref></text>
+				<head>(associated with Principal Section <ref>6.19.1</ref>)</head>
+				<auxiliary id="5">Forest, undergrowth<note>A group of three or more trees will be placed in one of the sections <ref>5.1.1</ref> to <ref>5.1.4</ref>, if it does not represent a forest in the proper sense.</note></auxiliary>
+				<auxiliary id="7">Vineyards</auxiliary>
+				<auxiliary id="9">Other cultivated areas</auxiliary>
+				<auxiliary id="10">Landscapes with haystack(s)</auxiliary>
+				<auxiliary id="11">Grasslands, pastures</auxiliary>
+				<auxiliary id="13">Pasturelands with mountains around or in the background</auxiliary>
+				<auxiliary id="15">Landscapes with windmill(s)</auxiliary>
+				<auxiliary id="16">Landscapes with house(s)</auxiliary>
+				<auxiliary id="17">Landscapes with factory(ies) or other industrial construction(s)</auxiliary>
+				<auxiliary id="19">Polar landscapes</auxiliary>
+				<auxiliary id="20">Cemeteries</auxiliary>
+				<auxiliary id="21">Golf courses, golf holes, putting greens</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="7" text="CONSTRUCTIONS, STRUCTURES FOR ADVERTISEMENTS, GATES OR BARRIERS">
+		<division id="1" text="DWELLINGS, BUILDINGS, ADVERTISEMENT HOARDINGS OR PILLARS, CAGES OR KENNELS FOR ANIMALS">
+			<section id="1" aux="">Castles, fortresses, crenellated walls, palaces</section>
+			<section id="3" aux="">Churches, cathedrals, abbeys, monasteries</section>
+			<section id="4" aux="">Mosques, minarets</section>
+			<section id="5" aux="">Pagodas</section>
+			<section id="6" aux="">Towers or masts, derricks (except <ref>7.1.16</ref>)<notes>
+					<note>Including transmitting masts.</note>
+					<note>Not including Eiffel Tower (<ref>7.5.2</ref>).</note>
+				</notes></section>
+			<section id="8" aux="">Houses, skyscrapers</section>
+			<section id="13" aux="">Windmills or water mills</section>
+			<section id="14" aux="">Industrial establishments, factory chimneys</section>
+			<section id="15" aux="">Filling stations (gasoline)</section>
+			<section id="16" aux="">Lighthouses</section>
+			<section id="17" aux="">Kiosks, shelters, fair booths, market stalls</section>
+			<section id="18" aux="">Advertisement hoardings or pillars, other structures for advertisements<note>Including barbershop poles.</note></section>
+			<section id="19" aux="">Huts, cabins</section>
+			<section id="20" aux="">Tents, yurts</section>
+			<section id="21" aux="">Igloos</section>
+			<section id="22" aux="">Animals' cages or kennels<note>Not including bird cages (<ref>3.7.20</ref>) and beehives (<ref>3.13.5</ref>).</note></section>
+			<section id="24" aux="">Dwellings or buildings stylized</section>
+			<section id="25" aux="">Other dwellings or buildings</section>
+			<section id="26" aux="">Shops, supermarkets, restaurants, theaters</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>7.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>7.1.8</ref></head>
+				<auxiliary id="9">Rural houses, farms, barns</auxiliary>
+				<auxiliary id="10">Flat-roofed houses</auxiliary>
+				<auxiliary id="11">Chalets</auxiliary>
+				<auxiliary id="12">Urban houses, skyscrapers</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>7.1.1</ref>-<ref>7.1.26</ref></head>
+				<auxiliary id="23">Dwellings or buildings in ruins</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="PARTS OF DWELLINGS OR OF BUILDINGS, INTERIORS">
+			<section id="1">Doors, entrances</section>
+			<section id="2">Windows, window panes, stained-glass windows</section>
+			<section id="3">Bays, balconies, balustrades, moucharabies</section>
+			<section id="4" aux="">Interiors</section>
+			<section id="11">Roofs</section>
+			<section id="12">Chimneys, chimney pots<note>Not including factory chimneys (<ref>7.1.14</ref>) and hearths (<ref>13.3.1</ref>).</note></section>
+			<section id="13">Shop window displays</section>
+			<section id="15">Staircases, escalators</section>
+			<section id="20">Blinds, shutters, awnings</section>
+			<section id="25">Other parts of dwellings or of buildings</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>7.3</ref></text>
+				<head>(associated with Principal Section <ref>7.3.4</ref>)</head>
+				<auxiliary id="5">Kitchens</auxiliary>
+				<auxiliary id="6">Bathrooms and sauna-rooms</auxiliary>
+				<auxiliary id="7">Bedrooms</auxiliary>
+				<auxiliary id="8">Cellars</auxiliary>
+				<auxiliary id="9">Other interiors</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="MONUMENTS, STADIUMS, FOUNTAINS">
+			<section id="1">Pyramids (structures)</section>
+			<section id="2">Constructions recognized as monuments (Great Wall of China, Eiffel Tower, Statue of Liberty, etc.)</section>
+			<section id="5" aux="">Other ancient monuments</section>
+			<section id="9">Stadiums, amphitheaters, playgrounds, sports fields</section>
+			<section id="10">Triumphal arches, porticos, town gates</section>
+			<section id="11">Labyrinths</section>
+			<section id="12">Totem poles</section>
+			<section id="13">Tombstones</section>
+			<section id="15">Fountains, basins, swimming pools, sprays or jets of water, wells</section>
+			<section id="25">Other monuments</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>7.5</ref></text>
+				<head>(associated with Principal Section <ref>7.5.5</ref>)</head>
+				<auxiliary id="6">Ancient temples or parts thereof</auxiliary>
+				<auxiliary id="8">Columns, obelisks</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="11" text="STRUCTURAL WORKS">
+			<section id="1">Bridges</section>
+			<section id="5">Tunnels</section>
+			<section id="10">Roads, intersections, road forks</section>
+			<section id="15">Railway lines</section>
+			<section id="20">Mooring posts, bollards</section>
+			<section id="21">Water hydrants, fire hydrants</section>
+			<section id="23">Dams</section>
+			<section id="25">Other structural works</section>
+		</division>
+		<division id="15" text="BUILDING MATERIALS, WALLS, GATES OR BARRIERS, SCAFFOLDING">
+			<section id="1">Stones for building, bricks</section>
+			<section id="5">Planks, plates, panels, flagstones</section>
+			<section id="6">Corrugated iron or other corrugated materials</section>
+			<section id="8">Representations of wood<note>Includes both the representation of natural wood surfaces, bark for instance, and that of wood cut with or against the grain. The representation of wood as an ornamental background will be placed in the appropriate sections of category 25.</note></section>
+			<section id="9">Tiles</section>
+			<section id="20">Other building materials</section>
+			<section id="22">Walls, gates or barriers</section>
+			<section id="25">Scaffolding</section>
+			<section id="26">Solar panels</section>
+		</division>
+	</category>
+	<category id="8" text="FOODSTUFFS">
+		<division id="1" text="BAKERS' PRODUCTS, PASTRY, CONFECTIONERY, CHOCOLATE">
+			<section id="1" aux="">Bread</section>
+			<section id="5">Pretzels</section>
+			<section id="6">Rusks, slices of bread, slices of bread spread with butter, jam or other edible substance of similar consistency, sandwiches</section>
+			<section id="7" aux="">Bread rolls, brioches</section>
+			<section id="8">Croissants</section>
+			<section id="9" aux="">Small biscuits</section>
+			<section id="15" aux="">Pastries</section>
+			<section id="18" aux="">Ices<note>Including wafer cones for ice cream</note></section>
+			<section id="19" aux="">Chocolate, confectionery<note>Including chewing gum.</note></section>
+			<section id="25">Other bakers' products</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>8.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>8.1.1</ref>, <ref>8.1.7</ref></head>
+				<auxiliary id="2">Pan loaves of square or rectangular shape</auxiliary>
+				<auxiliary id="3">Long loaves, French bread (baguettes)</auxiliary>
+				<auxiliary id="4">Loaves of round or cylindrical shape</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>8.1.9</ref></head>
+				<auxiliary id="10">Small biscuits of round shape (except A <ref>8.1.12</ref>)</auxiliary>
+				<auxiliary id="11">Small biscuits of square or rectangular shape (except A <ref>8.1.12</ref>)</auxiliary>
+				<auxiliary id="12">Small biscuits with lobed edges</auxiliary>
+				<auxiliary id="13">Small biscuits of triangular shape (except A <ref>8.1.12</ref>)</auxiliary>
+				<auxiliary id="14">Mixtures of small biscuits of different shapes</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>8.1.15</ref></head>
+				<auxiliary id="16">Tarts, flans, pies</auxiliary>
+				<auxiliary id="17">Cakes</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>8.1.18</ref>, <ref>8.1.19</ref></head>
+				<auxiliary id="20">Slabs of chocolate</auxiliary>
+				<auxiliary id="21">Sticks of chocolate</auxiliary>
+				<auxiliary id="22">Squares of chocolate, pralines, fondants or other sweets (except A <ref>8.1.23</ref>)</auxiliary>
+				<auxiliary id="23">Pralines, fondants or other wrapped sweets</auxiliary>
+				<auxiliary id="24">Lollipops</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="MILK, DAIRY PRODUCTS, CHEESES">
+			<section id="1">Milk, cream (except <ref>8.3.2</ref>)</section>
+			<section id="2">Whipped cream</section>
+			<section id="3" aux="">Butter, margarine</section>
+			<section id="8" aux="">Cheeses</section>
+			<section id="25">Other dairy products (except <ref>8.7.15</ref>)</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>8.3</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>8.3.3</ref></head>
+				<auxiliary id="4">Butter or margarine in pats</auxiliary>
+				<auxiliary id="5">Butter or margarine in slabs</auxiliary>
+				<auxiliary id="6">Butter or margarine in shell shape</auxiliary>
+				<auxiliary id="7">Butter or margarine in some other shape</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>8.3.8</ref></head>
+				<auxiliary id="9">Cheeses of round shape</auxiliary>
+				<auxiliary id="10">Cheeses of square or rectangular shape</auxiliary>
+				<auxiliary id="11">Cheeses of some other shape (uncut)</auxiliary>
+				<auxiliary id="12">Cheese cut up</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="BUTCHERS' MEAT, PORK PRODUCTS, FISHMONGERS' PRODUCTS">
+			<section id="1" aux="">Butchers' meat, pork products, fishmongers' products</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>8.5</ref></text>
+				<head>(associated with Principal Section <ref>8.5.1</ref>)</head>
+				<auxiliary id="2">Ham, legs of mutton, joints of meat</auxiliary>
+				<auxiliary id="3">Sausages ("fresh"), sausages ("dry"), salami</auxiliary>
+				<auxiliary id="4">Butchers' meat or pork products in slices</auxiliary>
+				<auxiliary id="10">Poultry or game cooked or prepared for cooking</auxiliary>
+				<auxiliary id="15">Fish, fish fillets or other fishmongers' products cooked or prepared for cooking</auxiliary>
+				<auxiliary id="25">Other butchers' meat, other pork products</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="OTHER FOODSTUFFS">
+			<section id="1">Soups or beverages (in plates, in cups, in bowls, in soup tureens, in glasses, etc.)</section>
+			<section id="2">Dumplings</section>
+			<section id="3">Macaroni, other pasta</section>
+			<section id="4">Pizzas</section>
+			<section id="5">Dishes or plates, filled</section>
+			<section id="7">Dishes of vegetables, vegetable salads</section>
+			<section id="8">Crisps (chips), potato products and similar products</section>
+			<section id="9">Popcorn</section>
+			<section id="10">Tacos, wraps, kebabs, empanadas, hamburgers and similar products<note>Not including food on skewers (<ref>8.7.23</ref>)</note></section>
+			<section id="11">Eggs of all kinds, cooked eggs</section>
+			<section id="14">Fruit salads, fruit compotes</section>
+			<section id="15">Baked custard, puddings, omelettes</section>
+			<section id="16">Pancakes, crêpes, tortillas</section>
+			<section id="17">Mixtures of foodstuffs classified in different divisions</section>
+			<section id="21">Sugar, salt, ground spices, flour</section>
+			<section id="22">Foodstuffs for dogs and cats (nuggets), pellets and flakes for animals</section>
+			<section id="23">Food on skewers</section>
+			<section id="25">Other foodstuffs not classified in <ref>8.7.1</ref> to <ref>8.7.23</ref></section>
+		</division>
+	</category>
+	<category id="9" text="TEXTILES, CLOTHING, SEWING ACCESSORIES, HEADWEAR, FOOTWEAR">
+		<division id="1" text="TEXTILES OTHER THAN CLOTHING, SHUTTLES">
+			<section id="1" aux="">Thread</section>
+			<section id="7" aux="">Laces, braids, tapes, cords, ropes<note>See also <ref>14.1.5</ref>.</note></section>
+			<section id="8">Stitches</section>
+			<section id="9">Embroidery, tea cloths, tray cloths, trimmings</section>
+			<section id="10">Ribbons, bows</section>
+			<section id="11" aux="">Cloth, network, flat linen, curtains, carpets<note>Not including nets for fishing, hunting or games (<ref>21.3.16</ref>).</note></section>
+			<section id="23">Bed coverings, cushions, eiderdowns<note>Bolsters are classified in <ref>12.1.1</ref>.</note></section>
+			<section id="24">Cloth labels, with scalloped edges or not</section>
+			<section id="25">Other textile articles not classified in divisions <ref>9.3</ref>, <ref>9.7</ref> and <ref>9.9</ref></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>9.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>9.1.1</ref></head>
+				<auxiliary id="2">Thread wound into a skein</auxiliary>
+				<auxiliary id="3">Thread wound on a bobbin or on some other support (except A <ref>9.1.4</ref>)</auxiliary>
+				<auxiliary id="4">Thread wound on a shuttle, shuttles with or without thread</auxiliary>
+				<auxiliary id="5">Thread wound into a ball</auxiliary>
+				<auxiliary id="6">Other presentations of thread</auxiliary>
+				<head>Auxiliary Section Associated with Principal Section <ref>9.1.7</ref></head>
+				<auxiliary id="13">Ropes, knotted, twisted or coiled<note>Including knotted, twisted or coiled laces, braids, tapes, cords and ropes.</note></auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>9.1.11</ref></head>
+				<auxiliary id="15">Network, loose weaving, chain stitches</auxiliary>
+				<auxiliary id="16">Cloth edged with a thread or one or more distinctive bands</auxiliary>
+				<auxiliary id="17">Flat linen<note>Including handkerchiefs and babies' napkins.</note></auxiliary>
+				<auxiliary id="18">Cloth in pieces or in rolls</auxiliary>
+				<auxiliary id="19">Cloth in piles</auxiliary>
+				<auxiliary id="20">Draped cloth, curtains</auxiliary>
+				<auxiliary id="21">Carpets, cloth with fringes</auxiliary>
+				<auxiliary id="22">Samples of cloth</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="CLOTHING">
+			<note>Not including headwear (<ref>9.7</ref>) and footwear (<ref>9.9</ref>).</note>
+			<section id="1" aux="">Clothing</section>
+			<section id="26" aux="">Groups of clothes of different kinds</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>9.3</ref></text>
+				<head>(associated with Principal Sections <ref>9.3.1</ref>, <ref>9.3.26</ref>)</head>
+				<auxiliary id="2">Jackets, waistcoats, coats, cloaks</auxiliary>
+				<auxiliary id="3">Trousers, breeches</auxiliary>
+				<auxiliary id="4">Suits or costumes (except A <ref>9.3.5</ref> and A <ref>9.3.14</ref>)</auxiliary>
+				<auxiliary id="5">Dresses, aprons, ladies' suits or costumes</auxiliary>
+				<auxiliary id="7">Ponchos</auxiliary>
+				<auxiliary id="8">Pullovers, sweaters</auxiliary>
+				<auxiliary id="9">Shirts, T-shirts, bodices, shirt-blouses</auxiliary>
+				<auxiliary id="10">Collars of clothing</auxiliary>
+				<auxiliary id="13">Ties, bow ties, silk scarves</auxiliary>
+				<auxiliary id="14">Underwear, underpants, diapers, bathing costumes</auxiliary>
+				<auxiliary id="15">Stockings, socks, bootees</auxiliary>
+				<auxiliary id="16">Gloves<note>Not including boxing gloves (<ref>21.3.23</ref>).</note></auxiliary>
+				<auxiliary id="17">Belts, buckles for belts</auxiliary>
+				<auxiliary id="18">Bibs</auxiliary>
+				<auxiliary id="19">Clothing pockets</auxiliary>
+				<auxiliary id="20">Parts of clothing of division <ref>9.3</ref> (except A <ref>9.3.10</ref> and A <ref>9.3.19</ref>)</auxiliary>
+				<auxiliary id="21">Diving suits</auxiliary>
+				<auxiliary id="25">Other clothing not classified in divisions <ref>9.7</ref> and <ref>9.9</ref></auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="SEWING ACCESSORIES, PATTERNS FOR DRESSMAKING">
+			<section id="1" aux="">Needles, thimbles, hooks, pins<note>See also <ref>14.3.1</ref>.</note></section>
+			<section id="10" aux="">Other sewing accessories<note>Not including scissors (<ref>14.7.18</ref>) and tape measures (<ref>17.5.1</ref>).</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>9.5</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>9.5.1</ref></head>
+				<auxiliary id="2">Sewing needles, straight or curved</auxiliary>
+				<auxiliary id="3">Knitting needles</auxiliary>
+				<auxiliary id="5">Thimbles</auxiliary>
+				<auxiliary id="6">Crochet hooks</auxiliary>
+				<auxiliary id="7">Fastening hooks</auxiliary>
+				<auxiliary id="8">Pins (except A <ref>9.5.9</ref>)</auxiliary>
+				<auxiliary id="9">Safety pins</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>9.5.10</ref></head>
+				<auxiliary id="12">Buttons (except A <ref>9.5.13</ref>)</auxiliary>
+				<auxiliary id="13">Press studs</auxiliary>
+				<auxiliary id="15">Slide fasteners</auxiliary>
+				<auxiliary id="16">Patterns for clothing<note>Patterns resembling clothing will be placed in <ref>9.3</ref>.</note></auxiliary>
+				<auxiliary id="17">Corset whalebones</auxiliary>
+				<auxiliary id="18">Stitchings, topstitchings</auxiliary>
+				<auxiliary id="25">Other sewing accessories, not classified in <ref>9.5.1</ref></auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="HEADWEAR">
+			<section id="1" aux="">Headwear</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>9.7</ref></text>
+				<head>(associated with Principal Section <ref>9.7.1</ref>)</head>
+				<auxiliary id="2">Turbans</auxiliary>
+				<auxiliary id="5">Caps and berets</auxiliary>
+				<auxiliary id="9">Cocked hats</auxiliary>
+				<auxiliary id="11">Kepis</auxiliary>
+				<auxiliary id="13">Phrygian caps</auxiliary>
+				<auxiliary id="15">Fez</auxiliary>
+				<auxiliary id="17">Broad-brimmed hats (Mexican hats or cowboys' hats)</auxiliary>
+				<auxiliary id="19">Cooks' caps</auxiliary>
+				<auxiliary id="21">Protective helmets<note>Not including helmets as parts of armour (<ref>23.5.5</ref>) and Mercury's helmet (with wings) (<ref>24.11.14</ref>).</note></auxiliary>
+				<auxiliary id="22">Mortarboards</auxiliary>
+				<auxiliary id="25">Other headwear</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="9" text="FOOTWEAR">
+			<section id="1" aux="">Footwear</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>9.9</ref></text>
+				<head>(associated with Principal Section <ref>9.9.1</ref>)</head>
+				<auxiliary id="2">Clogs</auxiliary>
+				<auxiliary id="3">Low-heeled shoes</auxiliary>
+				<auxiliary id="5">High-heeled shoes</auxiliary>
+				<auxiliary id="7">Boots, top boots</auxiliary>
+				<auxiliary id="10">Carpet slippers</auxiliary>
+				<auxiliary id="11">Sports footwear, ski boots</auxiliary>
+				<auxiliary id="13">Babies' footwear</auxiliary>
+				<auxiliary id="14">Sandals, flip flops</auxiliary>
+				<auxiliary id="15">Soles of boots and shoes, footprints left by boots and shoes</auxiliary>
+				<auxiliary id="17">Other parts of footwear<note>Not including fastening hooks (<ref>9.5.1</ref>), buttons (<ref>9.5.10</ref>), press studs (<ref>9.5.10</ref>), slide fasteners (<ref>9.5.10</ref>), nails (<ref>14.3.1</ref>) and eyelets (<ref>14.3.1</ref>).</note></auxiliary>
+				<auxiliary id="25">Other footwear</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="10" text="TOBACCO, SMOKERS' REQUISITES, MATCHES, TRAVEL GOODS, FANS, TOILET ARTICLES">
+		<division id="1" text="TOBACCO, SMOKERS' REQUISITES, MATCHES">
+			<section id="1" aux="">Tobacco</section>
+			<section id="10" aux="">Smokers' requisites, matches</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>10.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>10.1.1</ref></head>
+				<auxiliary id="2">Cut tobacco</auxiliary>
+				<auxiliary id="3">Cigars</auxiliary>
+				<auxiliary id="5">Cigarettes</auxiliary>
+				<auxiliary id="7">Tobacco in any other form<note>Not including tobacco leaves, dried or not (<ref>5.3.1</ref>).</note></auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>10.1.10</ref></head>
+				<auxiliary id="11">Pipes</auxiliary>
+				<auxiliary id="12">Hookahs</auxiliary>
+				<auxiliary id="13">Cigarette holders and cigar holders</auxiliary>
+				<auxiliary id="14">Pipe cleaners</auxiliary>
+				<auxiliary id="15">Cigar cutters</auxiliary>
+				<auxiliary id="16">Tobacco jars</auxiliary>
+				<auxiliary id="17">Tobacco pouches</auxiliary>
+				<auxiliary id="18">Lighters</auxiliary>
+				<auxiliary id="19">Ash trays</auxiliary>
+				<auxiliary id="20">Matches</auxiliary>
+				<auxiliary id="21">Electronic cigarettes and cigars, vaporizers for smoking</auxiliary>
+				<auxiliary id="25">Other smokers' requisites</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="TRAVEL GOODS, FANS, BAGS">
+			<section id="1" aux="">Walking sticks, umbrellas, parasols</section>
+			<section id="7">Fans</section>
+			<section id="8">Wallets, purses</section>
+			<section id="10" aux="">Bags, suitcases, trunks</section>
+			<section id="25">Other travel goods</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>10.3</ref></text>
+				<head>Auxiliary Section Associated with Principal Section <ref>10.3.1</ref></head>
+				<auxiliary id="4">Open umbrellas or parasols</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>10.3.10</ref></head>
+				<auxiliary id="11">Shopping bags</auxiliary>
+				<auxiliary id="12">Satchels, briefcases</auxiliary>
+				<auxiliary id="13">Handbags</auxiliary>
+				<auxiliary id="14">Handbag, suitcase or trunk fasteners<note>Not including slide fasteners (<ref>9.5.10</ref>).</note></auxiliary>
+				<auxiliary id="15">Rucksacks</auxiliary>
+				<auxiliary id="16">Suitcases, trunks</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="TOILET ARTICLES, MIRRORS">
+			<section id="1">Toothbrushes, dose of toothpaste</section>
+			<section id="4" aux="">Shaving articles (except <ref>10.5.21</ref>)</section>
+			<section id="11">Hair clippers</section>
+			<section id="13">Combs, hairbrushes</section>
+			<section id="15">Lipsticks</section>
+			<section id="17">Mirrors<note>Not including mirrors used in medicine (<ref>19.13.1</ref>).</note></section>
+			<section id="19">Sprays for toilet purposes</section>
+			<section id="21">Soap</section>
+			<section id="25">Other toilet articles, other cosmetic or toilet products<note>Not including sponges (<ref>11.7.1</ref>) and packaging (cases, tubes, bottles, etc.) containing cosmetic or toilet products classified in divisions <ref>19.3</ref> or <ref>19.7</ref>.</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>10.5</ref></text>
+				<head>(associated with Principal Section <ref>10.5.4</ref>)</head>
+				<auxiliary id="5">Open razors</auxiliary>
+				<auxiliary id="6">Safety razors</auxiliary>
+				<auxiliary id="7">Blades for safety razors</auxiliary>
+				<auxiliary id="8">Electric razors</auxiliary>
+				<auxiliary id="9">Shaving brushes</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="11" text="HOUSEHOLD UTENSILS">
+		<note>Not including household utensils classified in categories 12, 13 or 19.</note>
+		<division id="1" text="KNIVES, FORKS AND SPOONS, KITCHEN UTENSILS AND MACHINES">
+			<section id="1" aux="">Knives, forks and spoons</section>
+			<section id="10" aux="">Kitchen utensils and machines<note>Not including kitchen utensils and machines of divisions <ref>11.3</ref> and <ref>13.3</ref> and mortars (<ref>19.11.1</ref>).</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>11.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>11.1.1</ref></head>
+				<auxiliary id="2">Spoons</auxiliary>
+				<auxiliary id="3">Knives</auxiliary>
+				<auxiliary id="4">Forks</auxiliary>
+				<auxiliary id="5">Sets consisting of knife(ves), fork(s) and/or spoon(s)</auxiliary>
+				<auxiliary id="6">Chopsticks</auxiliary>
+				<auxiliary id="9">Spatulas, tart slices, other table implements</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>11.1.10</ref></head>
+				<auxiliary id="11">Funnels</auxiliary>
+				<auxiliary id="13">Strainers, colanders</auxiliary>
+				<auxiliary id="14">Tin openers, bottle openers, corkscrews</auxiliary>
+				<auxiliary id="15">Vegetable grinders, meat mincers, grinding stones</auxiliary>
+				<auxiliary id="17">Chopping or carving boards</auxiliary>
+				<auxiliary id="18">Coffee filters</auxiliary>
+				<auxiliary id="19">Coffee mills</auxiliary>
+				<auxiliary id="20">Pepper mills</auxiliary>
+				<auxiliary id="21">Mixers</auxiliary>
+				<auxiliary id="22">Rolling pins</auxiliary>
+				<auxiliary id="25">Other kitchen utensils or machines</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="CONTAINERS FOR BEVERAGES, PLATES AND DISHES, KITCHEN UTENSILS FOR SERVING, PREPARING OR COOKING FOOD OR DRINK">
+			<note>Not including kitchen utensils classified in <ref>11.1</ref>.</note>
+			<section id="1" aux="">Drinking vessels, cups (trophies)</section>
+			<section id="5" aux="">Eating or serving vessels, trays</section>
+			<section id="14" aux="">Tea pots, coffee pots, kettles</section>
+			<section id="18" aux="">Saucepans, pots, stewpans, frying pans, cooking griddles, cauldrons</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>11.3</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>11.3.1</ref></head>
+				<auxiliary id="2">Glasses with or without stems, without handles</auxiliary>
+				<auxiliary id="3">Tankards, glasses with handles</auxiliary>
+				<auxiliary id="4">Cups, cups with saucers</auxiliary>
+				<auxiliary id="6">Drinking straws</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>11.3.1</ref>, <ref>11.3.5</ref></head>
+				<auxiliary id="7">Bowls</auxiliary>
+				<auxiliary id="23">Plates and dishes with knives, forks or spoons</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>11.3.5</ref></head>
+				<auxiliary id="8">Serving jugs</auxiliary>
+				<auxiliary id="9">Plates, saucers</auxiliary>
+				<auxiliary id="10">Dishes, fruit dishes, salad bowls, fruit bowls</auxiliary>
+				<auxiliary id="11">Sauce boats, soup tureens</auxiliary>
+				<auxiliary id="13">Cruets, salt cellars, pepper casters, mustard pots</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>11.3.1</ref>-<ref>11.3.18</ref></head>
+				<auxiliary id="20">Containers, plates or dishes containing food or drink</auxiliary>
+				<auxiliary id="25">Other plates and dishes</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="OTHER HOUSEHOLD UTENSILS">
+			<section id="1" aux="">Household utensils not classified in divisions <ref>11.1</ref> or <ref>11.3</ref></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>11.7</ref></text>
+				<head>(associated with Principal Section <ref>11.7.1</ref>)</head>
+				<auxiliary id="3">Coat hangers</auxiliary>
+				<auxiliary id="4">Clothes-pegs, clothes-pins</auxiliary>
+				<auxiliary id="5">Brushes, sponges, steel wool<note>Not including brushes for toilet purposes (<ref>10.5.1</ref> and <ref>10.5.25</ref>).</note></auxiliary>
+				<auxiliary id="7">Brooms, window cleaning instruments</auxiliary>
+				<auxiliary id="8">Bag sealing clips</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="12" text="FURNITURE, SANITARY INSTALLATIONS">
+		<division id="1" text="FURNITURE">
+			<note>Including office furniture.</note>
+			<section id="1" aux="">Furniture</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>12.1</ref></text>
+				<head>(associated with Principal Section <ref>12.1.1</ref>)</head>
+				<auxiliary id="2">Cots</auxiliary>
+				<auxiliary id="3">Beds</auxiliary>
+				<auxiliary id="4">Mattresses, wedges, bolsters<note>Cushions are classified in <ref>9.1.23</ref>.</note></auxiliary>
+				<auxiliary id="5">Cradles</auxiliary>
+				<auxiliary id="6">Hammocks</auxiliary>
+				<auxiliary id="9">Chairs, armchairs, stools</auxiliary>
+				<auxiliary id="10">Benches, forms, seats, sofas</auxiliary>
+				<auxiliary id="15">Tables, work benches, butchers' blocks, shop counters</auxiliary>
+				<auxiliary id="16">Desks</auxiliary>
+				<auxiliary id="17">Chests of drawers, trunks</auxiliary>
+				<auxiliary id="19">Cupboards, sideboards, safes, strongboxes</auxiliary>
+				<auxiliary id="21">Sets of shelves, whatnots, dressers</auxiliary>
+				<auxiliary id="22">Clothes stands (valets)</auxiliary>
+				<auxiliary id="25">Other pieces of furniture<note>Not including mirrors (<ref>10.5.17</ref>).</note></auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="SANITARY INSTALLATIONS">
+			<section id="1" aux="">Sanitary installations</section>
+			<section id="2">Washbasins, sinks</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>12.3</ref></text>
+				<head>(associated with Principal Section <ref>12.3.1</ref>)</head>
+				<auxiliary id="3">Baths</auxiliary>
+				<auxiliary id="4">Showers</auxiliary>
+				<auxiliary id="7">Water closets and bidets, flushing cisterns</auxiliary>
+				<auxiliary id="11">Taps<note>Including taps which are not part of a sanitary installation.</note></auxiliary>
+				<auxiliary id="25">Other sanitary installations</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="13" text="LIGHTING, WIRELESS VALVES, HEATING, COOKING OR REFRIGERATING EQUIPMENT, WASHING MACHINES, DRYING EQUIPMENT">
+		<division id="1" text="LIGHTING, WIRELESS VALVES">
+			<section id="1" aux="">Candles, candlesticks</section>
+			<section id="5" aux="">Flambeaux, torches (except <ref>13.1.6</ref>)</section>
+			<section id="6" aux="">Lamps, fairy lights, lanterns, wireless valves</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>13.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>13.1.1</ref></head>
+				<auxiliary id="2">Candlesticks (except A <ref>13.1.3</ref>)</auxiliary>
+				<auxiliary id="3">Candlesticks with several branches</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>13.1.6</ref></head>
+				<auxiliary id="7">Oil lamps, lamps emitting a faint light</auxiliary>
+				<auxiliary id="8">Fairy lights, lanterns (except A <ref>13.1.9</ref>)</auxiliary>
+				<auxiliary id="9">Hurricane lamps</auxiliary>
+				<auxiliary id="10">Street lamps, standard lamps</auxiliary>
+				<auxiliary id="11">Table lamps, Argand lamps, lampshades</auxiliary>
+				<auxiliary id="12">Hanging lamps</auxiliary>
+				<auxiliary id="13">Bracket lamps</auxiliary>
+				<auxiliary id="14">Electric torches, pocket lamps</auxiliary>
+				<auxiliary id="15">Flashlights for signalling</auxiliary>
+				<auxiliary id="16">Vehicle headlights</auxiliary>
+				<auxiliary id="17">Electric light bulbs or tubes</auxiliary>
+				<auxiliary id="18">Wireless valves</auxiliary>
+				<auxiliary id="20">Parts of lamps (except A <ref>13.1.11</ref> and A <ref>13.1.17</ref>)</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>13.1.1</ref>-<ref>13.1.6</ref></head>
+				<auxiliary id="25">Other lighting apparatus</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="HEATING, COOKING OR REFRIGERATING EQUIPMENT, WASHING MACHINES, DRYING EQUIPMENT">
+			<section id="1" aux="">Heating, cooking or refrigerating equipment</section>
+			<section id="23">Washing machines, dishwashers (machines)</section>
+			<section id="24" aux="">Household drying equipment</section>
+			<section id="25">Irons and other ironing apparatus</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>13.3</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>13.3.1</ref></head>
+				<auxiliary id="2">Hearths, braziers, other heating apparatus with open fire</auxiliary>
+				<auxiliary id="3">Boilers for heating, stoves for rooms</auxiliary>
+				<auxiliary id="5">Radiators, sauna heating equipment, other heating apparatus</auxiliary>
+				<auxiliary id="6">Parts of heating apparatus</auxiliary>
+				<auxiliary id="7">Kitchen stoves, plate warmers and dish heaters, grills, barbecues</auxiliary>
+				<auxiliary id="9">Other cooking equipment</auxiliary>
+				<auxiliary id="21">Refrigerating equipment</auxiliary>
+			</auxiliaries>
+			<auxiliaries>
+				<text>Auxiliary Section Associated with Principal Section <ref>13.3.24</ref></text>
+				<auxiliary id="10">Hair dryers</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="14" text="IRONMONGERY, TOOLS, LADDERS">
+		<division id="1" text="TUBES, CABLES, HEAVY IRONMONGERY ARTICLES">
+			<note>Including representations of non-metallic ironmongery articles.</note>
+			<section id="1" aux="">Tubes, pipes, sluices</section>
+			<section id="5" aux="">Bars, cables<notes>
+					<note>Including electric cables.</note>
+					<note>See also <ref>9.1.7</ref>.</note>
+				</notes></section>
+			<section id="13" aux="">Chains, links of chain</section>
+			<section id="18" aux="">Other heavy ironmongery articles</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>14.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>14.1.1</ref></head>
+				<auxiliary id="2">Tubes or pipes, bent, coiled or twisted<note>Includes flexible tubes (household hoses, hoses for irrigation and hoses for fire fighting).</note></auxiliary>
+				<auxiliary id="3">Joints of pipes or of tubes, sluices</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>14.1.5</ref></head>
+				<auxiliary id="6">Bars or cables, braided or twisted</auxiliary>
+				<auxiliary id="7">Sections of cables</auxiliary>
+				<auxiliary id="8">Cables with distinctive wires or with sections of different colours</auxiliary>
+				<auxiliary id="10">Cables or cords with electric plugs</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>14.1.13</ref></head>
+				<auxiliary id="14">Block chains (for bicycles, motorcycles, etc.)</auxiliary>
+				<auxiliary id="15">Links of chain</auxiliary>
+				<auxiliary id="16">Chains forming a ring</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>14.1.18</ref></head>
+				<auxiliary id="19">Girders, spars, rods, rails</auxiliary>
+				<auxiliary id="20">Profiles of girders, of spars, of rods or of rails</auxiliary>
+				<auxiliary id="22">Iron rods for reinforcing concrete, structural frameworks of such iron</auxiliary>
+				<auxiliary id="23">Barbed wire</auxiliary>
+				<auxiliary id="24">Wire netting</auxiliary>
+				<auxiliary id="25">Other heavy ironmongery articles</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="SMALL IRONMONGERY ARTICLES, SPRINGS">
+			<section id="1" aux="">Nails, screws, bolts, rivets, dowel pins, screw nuts, drawing pins<note>See also <ref>9.5.1</ref>.</note></section>
+			<section id="20">Other small ironmongery articles</section>
+			<section id="21">Springs<notes>
+					<note>Includes all springs, of whatever kind or for whatever purpose.</note>
+					<note>Does not include door closers (<ref>15.1.25</ref>).</note>
+				</notes></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>14.3</ref></text>
+				<head>(associated with Principal Section <ref>14.3.1</ref>)</head>
+				<auxiliary id="2">Nails</auxiliary>
+				<auxiliary id="3">Screws, bolts, rivets, dowel pins, drawing pins</auxiliary>
+				<auxiliary id="7">Nails, screws, bolts, rivets and/or dowel pins, crossed<note>See also <ref>9.5.1</ref>.</note></auxiliary>
+				<auxiliary id="9">Screw nuts</auxiliary>
+				<auxiliary id="11">Hooks<note>Not including fastening hooks for clothing (<ref>9.5.1</ref>).</note></auxiliary>
+				<auxiliary id="13">Terminal connectors for cables, cable clamps, collars, junction sleeves, rings, washers, eyelets, clips, segments, joints, gaskets</auxiliary>
+				<auxiliary id="15">Door handles, window handles, hinges, butt-hinges</auxiliary>
+				<auxiliary id="16">Door bolts, latches</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="KEYS FOR LOCKS, LOCKS, PADLOCKS">
+			<section id="1" aux="">Keys, part of keys</section>
+			<section id="20">Keyrings, with or without keys</section>
+			<section id="21">Locks, escutcheons, keyholes</section>
+			<section id="23">Padlocks</section>
+			<section id="24">Handcuffs</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>14.5</ref></text>
+				<head>(associated with Principal Section <ref>14.5.1</ref>)</head>
+				<auxiliary id="2">One key</auxiliary>
+				<auxiliary id="3">Two keys</auxiliary>
+				<auxiliary id="6">More than two keys</auxiliary>
+				<auxiliary id="9">Parts of keys</auxiliary>
+				<auxiliary id="12">Keys with bows of circular, oval or constricted oval shape</auxiliary>
+				<auxiliary id="13">Keys with lobed bows</auxiliary>
+				<auxiliary id="14">Keys with diamond-shaped bows, figured or otherwise, with straight or concave edge</auxiliary>
+				<auxiliary id="15">Keys of some other shape</auxiliary>
+				<auxiliary id="18">Flat keys</auxiliary>
+				<auxiliary id="19">Other keys</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="TOOLS">
+			<notes>
+				<note>Including handles.</note>
+				<note>Not including agricultural or horticultural implements classified in division <ref>14.9</ref>.</note>
+			</notes>
+			<section id="1" aux="">Hammers, sledge-hammers, mallets</section>
+			<section id="2" aux="">Axes</section>
+			<section id="4">Anvils, shoemakers' lasts</section>
+			<section id="6" aux="">Other tools (except <ref>14.7.18</ref> to <ref>14.7.23</ref>)</section>
+			<section id="18" aux="">Cutlery<note>Not including open razors (<ref>10.5.4</ref>), table knives (<ref>11.1.1</ref>) and daggers (<ref>23.1.1</ref>).</note></section>
+			<section id="23">Bricklayers' trowels and plasterers' hawks, spatulas other than artists' palette knives (<ref>20.1.1</ref>)</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>14.7</ref></text>
+				<head>Auxiliary Section Associated with Principal Sections <ref>14.7.1</ref>, <ref>14.7.2</ref></head>
+				<auxiliary id="3">Two hammers, two sledge-hammers or two axes, crossed</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>14.7.6</ref></head>
+				<auxiliary id="7">Tongs, pincers</auxiliary>
+				<auxiliary id="8">Tweezers</auxiliary>
+				<auxiliary id="9">Wedge keys, spanners, screwdrivers</auxiliary>
+				<auxiliary id="11">Braces, bow handles, hand drills</auxiliary>
+				<auxiliary id="12">Power drills, pneumatic hammers</auxiliary>
+				<auxiliary id="13">Bits (for drills), drills</auxiliary>
+				<auxiliary id="14">Sharpening stones, whitening stones</auxiliary>
+				<auxiliary id="15">Saws, saw benches, chain saws</auxiliary>
+				<auxiliary id="16">Saw blades or belts of band saws, chains of chain saws<note>Not including sawtoothed wheels and disks of circular saws (<ref>15.7.1</ref>).</note></auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>14.7.18</ref></head>
+				<auxiliary id="19">Knives, shoemakers' cutters<note>Including multifunction knives.</note></auxiliary>
+				<auxiliary id="20">Scissors (except A <ref>14.7.21</ref>)</auxiliary>
+				<auxiliary id="21">Sheep shears</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="9" text="AGRICULTURAL OR HORTICULTURAL IMPLEMENTS, ICE AXES">
+			<section id="1" aux="">Spades</section>
+			<section id="5">Pickaxes, ice axes, hoes</section>
+			<section id="7">Scythes, sickles</section>
+			<section id="10" aux="">Other agricultural or horticultural implements<note>Not including hoses for irrigation (<ref>14.1.1</ref>).</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>14.9</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>14.9.1</ref></head>
+				<auxiliary id="2">Spades, round or pointed</auxiliary>
+				<auxiliary id="3">Spades, rectangular or square</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>14.9.10</ref></head>
+				<auxiliary id="11">Rakes</auxiliary>
+				<auxiliary id="13">Ploughs, ploughshares</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="11" text="LADDERS">
+			<section id="1" aux="">Ladders</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>14.11</ref></text>
+				<head>(associated with Principal Section <ref>14.11.1</ref>)</head>
+				<auxiliary id="2">Single ladders</auxiliary>
+				<auxiliary id="3">Double ladders</auxiliary>
+				<auxiliary id="4">Stepladders</auxiliary>
+				<auxiliary id="5">Swimming pool ladders</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="15" text="MACHINERY, MOTORS, ENGINES">
+		<division id="1" text="MACHINES FOR INDUSTRY OR AGRICULTURE, INDUSTRIAL INSTALLATIONS, MOTORS, ENGINES, VARIOUS MECHANICAL APPLIANCES">
+			<note>Not including machines for household use and spinning wheels (<ref>15.3</ref>) or office machines (<ref>15.5</ref>).</note>
+			<section id="1">Machines for industry and industrial installations (such as for pressing, grinding, mixing, distilling or excavating, including millstones)</section>
+			<section id="7">Conveyor belts</section>
+			<section id="11">Motors, engines</section>
+			<section id="13">Propellers, ventilators, blowers, turbines, burners<note>Includes all kinds of propellers, including those for aircraft or ships.</note></section>
+			<section id="17">Parts of machines for industry or agriculture, of industrial installations or of motors and engines (including robotic arms)</section>
+			<section id="19">Cranes, blocks and tackle, pulleys</section>
+			<section id="21">Sprayers, paint sprayguns, fire extinguishers, water sprinklers</section>
+			<section id="22">Machines for agriculture<notes>
+					<note>Including lawn mowers and other garden machines.</note>
+					<note>Tools for agriculture are classified in division <ref>14.9</ref>.</note>
+				</notes></section>
+			<section id="23">Petrol pumps</section>
+			<section id="24">Automatic distributors, coin-freed vending machines (except <ref>15.1.23</ref>), cash registers, electronic payment machines</section>
+			<section id="25">Various other mechanical appliances<notes>
+					<note>Including door closers.</note>
+					<note>Not including power drills and pneumatic hammers (<ref>14.7.6</ref>).</note>
+				</notes></section>
+		</division>
+		<division id="3" text="MACHINES FOR HOUSEHOLD USE, SPINNING WHEELS">
+			<section id="1" aux="">Machines for household use<note>Not including kitchen machines (<ref>11.1.10</ref>), washing machines (<ref>13.3.23</ref>) and household drying equipment (<ref>13.3.24</ref>).</note></section>
+			<section id="11">Spinning wheels, distaffs, looms</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>15.3</ref></text>
+				<head>(associated with Principal Section <ref>15.3.1</ref>)</head>
+				<auxiliary id="3">Sewing machines</auxiliary>
+				<auxiliary id="5">Vacuum cleaners, polishers</auxiliary>
+				<auxiliary id="9">Other household machines</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="OFFICE MACHINES">
+			<note>Not including fax machines, printers, scanners, photocopiers (A <ref>16.1.12</ref>).</note>
+			<section id="1">Typewriters<note>Not including word processors (<ref>16.1.4</ref>).</note></section>
+			<section id="25">Other office machines</section>
+		</division>
+		<division id="7" text="WHEELS, BEARINGS">
+			<section id="1" aux="">Cog wheels, wheel cogs</section>
+			<section id="7" aux="">Ships' wheels, capstans, paddle wheels</section>
+			<section id="9" aux="">Other wheels, with or without spokes<note>Not including tyred wheels and vehicle wheels mounted on axles (<ref>18.1.21</ref>).</note></section>
+			<section id="11" aux="">Ball bearings and other bearings</section>
+			<section id="15" aux="">Gearing, several wheels in juxtaposition, transmission wheels</section>
+			<section id="17" aux="">Wheels or wheel segments with wings</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>15.7</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>15.7.1</ref></head>
+				<auxiliary id="2">Sawtoothed wheels, disks of circular saws</auxiliary>
+				<auxiliary id="3">Segments of cog wheels, wheel cogs</auxiliary>
+				<auxiliary id="4">Cog wheels or segments of cog wheels with spokes</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>15.7.1</ref>-<ref>15.7.17</ref></head>
+				<auxiliary id="18">Wheels or bearings without any inscription or design</auxiliary>
+				<auxiliary id="19">Wheels or bearings with inscription</auxiliary>
+				<auxiliary id="20">Wheels or bearings with human beings, animals or plants</auxiliary>
+				<auxiliary id="21">Wheels or bearings with other figurative elements</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="9" text="ELECTRICAL EQUIPMENT">
+			<note>Not including electric lamps and wireless valves (<ref>13.1.6</ref>) or electric cables (<ref>14.1.5</ref>).</note>
+			<section id="1" aux="">Electrical equipment</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>15.9</ref></text>
+				<head>(associated with Principal Section <ref>15.9.1</ref>)</head>
+				<auxiliary id="2">Batteries, piles</auxiliary>
+				<auxiliary id="3">Sparking plugs</auxiliary>
+				<auxiliary id="9">Electrical accessories for vehicles (except A <ref>15.9.2</ref> and A <ref>15.9.3</ref>)<note>Not including flashing signal lamps (<ref>13.1.6</ref>) and vehicle headlamps (<ref>13.1.6</ref>).</note></auxiliary>
+				<auxiliary id="10">Electric plugs</auxiliary>
+				<auxiliary id="11">Switches</auxiliary>
+				<auxiliary id="12">Electric outlets</auxiliary>
+				<auxiliary id="15">Insulators</auxiliary>
+				<auxiliary id="16">Transistors, diodes, resistors and magnets</auxiliary>
+				<auxiliary id="18">Integrated circuits, computer chips<note>Including memory chips and cards.</note></auxiliary>
+				<auxiliary id="25">Other electrical apparatus</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="16" text="TELECOMMUNICATIONS, SOUND RECORDING OR REPRODUCTION, COMPUTERS, PHOTOGRAPHY, CINEMATOGRAPHY, OPTICS">
+		<division id="1" text="TELECOMMUNICATIONS, SOUND RECORDING OR REPRODUCTION, COMPUTERS">
+			<section id="1">Aerials, satellite dishes; pylons, posts or lines for telephone or electricity</section>
+			<section id="4" aux="">Telecommunication, television, sound recording or sound reproduction apparatus and equipment, computers</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>16.1</ref></text>
+				<head>(associated with Principal Section <ref>16.1.4</ref>)</head>
+				<auxiliary id="5">Radio or television apparatus<notes>
+						<note>Including apparatus for reproduction of images (video).</note>
+						<note>Not including wireless valves (<ref>13.1.6</ref>).</note>
+					</notes></auxiliary>
+				<auxiliary id="6">Computers, word processors</auxiliary>
+				<auxiliary id="7">Computer mouses</auxiliary>
+				<auxiliary id="8">Computer keyboards, numeric keypads, one or more keys</auxiliary>
+				<auxiliary id="11">Telephone receivers</auxiliary>
+				<auxiliary id="12">Fax machines, printers, scanners, photocopiers</auxiliary>
+				<auxiliary id="13">Microphones</auxiliary>
+				<auxiliary id="14">Headphones</auxiliary>
+				<auxiliary id="15">Record players</auxiliary>
+				<auxiliary id="16">Discs, CDs, DVDs for sound, image and data recording and reproduction; sleeves and boxes for discs</auxiliary>
+				<auxiliary id="17">Recording tapes, cassettes for recording tapes</auxiliary>
+				<auxiliary id="20">Mobile telephones, smartphones, tablet computers</auxiliary>
+				<auxiliary id="25">Other apparatus for telecommunication or the recording or reproduction of sound</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="PHOTOGRAPHY, CINEMATOGRAPHY, OPTICS">
+			<section id="1" aux="">Photographic or cinematographic apparatus, projection apparatus and lanterns<note>Including video cameras, traffic radars and photographic lenses.</note></section>
+			<section id="11">Other apparatus, instruments or equipment for photography or the cinema</section>
+			<section id="13">Spectacles, spectacle frames</section>
+			<section id="15">Binoculars, telescopes, field glasses, microscopes</section>
+			<section id="17">Magnifying glasses with handle</section>
+			<section id="19">Optical lenses, contact lenses, spectacle lenses</section>
+			<section id="25">Other optical apparatus, instruments or equipment</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>16.3</ref></text>
+				<head>(associated with Principal Section <ref>16.3.1</ref>)</head>
+				<auxiliary id="3">Iris diaphragms</auxiliary>
+				<auxiliary id="5">Films, containers for films</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="17" text="HOROLOGICAL INSTRUMENTS, JEWELRY, WEIGHTS AND MEASURES">
+		<division id="1" text="HOROLOGICAL AND OTHER TIME-MEASURING INSTRUMENTS">
+			<section id="1" aux="">Horological instruments</section>
+			<section id="17">Sundials</section>
+			<section id="19">Sandglasses</section>
+			<section id="25">Other time-measuring instruments</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>17.1</ref></text>
+				<head>(associated with Principal Section <ref>17.1.1</ref>)</head>
+				<auxiliary id="2">Circular dials with or without hands<note>Not including dials of measuring instruments other than horological (<ref>17.5.1</ref>).</note></auxiliary>
+				<auxiliary id="3">Dials not being circular, with or without hands<note>Not including dials of measuring instruments other than horological (<ref>17.5.1</ref>).</note></auxiliary>
+				<auxiliary id="5">Hands of horological instruments</auxiliary>
+				<auxiliary id="6">Other parts of horological instruments<note>Not including spiral springs (<ref>14.3.21</ref>).</note></auxiliary>
+				<auxiliary id="7">Watches</auxiliary>
+				<auxiliary id="8">Chronometers</auxiliary>
+				<auxiliary id="9">Clocks, alarm clocks</auxiliary>
+				<auxiliary id="13">Watch bracelets</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="2" text="JEWELRY">
+			<section id="1" aux="">Precious stones</section>
+			<section id="5" aux="">Pearls</section>
+			<section id="13">Necklaces, bracelets, jewelry chains</section>
+			<section id="17">Rings and wedding rings</section>
+			<section id="25">Other jewels<note>Including cuff links, tie pins and hat pins.</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>17.2</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>17.2.1</ref></head>
+				<auxiliary id="2">Precious stones cut in facets</auxiliary>
+				<auxiliary id="4">Other representations of precious stones</auxiliary>
+				<head>Auxiliary Section Associated with Principal Section <ref>17.2.5</ref></head>
+				<auxiliary id="6">Pearls or precious stones in an oyster</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="BALANCES, WEIGHTS">
+			<section id="1" aux="">Balances, weights</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>17.3</ref></text>
+				<head>(associated with Principal Section <ref>17.3.1</ref>)</head>
+				<auxiliary id="2">Balances with two trays</auxiliary>
+				<auxiliary id="3">Other balances</auxiliary>
+				<auxiliary id="5">Parts of balances</auxiliary>
+				<auxiliary id="11">Weights</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="MEASURES">
+			<note>Including calculating instruments.</note>
+			<section id="1" aux="">Measures<note>Not including time-measuring instruments, classified in <ref>17.1</ref>, or balances and weights, classified in <ref>17.3</ref>.</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>17.5</ref></text>
+				<head>(associated with Principal Section <ref>17.5.1</ref>)</head>
+				<auxiliary id="2">Instruments for linear measurement (yardsticks, graduated rulers, tape measures, surveyors' tapes and chains)</auxiliary>
+				<auxiliary id="3">Slide rules, calculating disks and cylinders</auxiliary>
+				<auxiliary id="4">Abacuses</auxiliary>
+				<auxiliary id="5">Gauges, calipers, vernier gauges, micrometers</auxiliary>
+				<auxiliary id="7">Compasses for draftsmen and masons</auxiliary>
+				<auxiliary id="9">Squares, French curves, T-squares</auxiliary>
+				<auxiliary id="13">Plumb lines, lead weights for plumblines</auxiliary>
+				<auxiliary id="15">Levels</auxiliary>
+				<auxiliary id="17">Dials of measuring instruments<note>Not including dials of horological instruments (<ref>17.1.1</ref>).</note></auxiliary>
+				<auxiliary id="19">Thermometers</auxiliary>
+				<auxiliary id="21">Compasses, mariners' compasses<note>Not including compass cards (<ref>1.1.17</ref>).</note></auxiliary>
+				<auxiliary id="25">Other measuring instruments, markers, weather vanes, anemometers, wind-socks</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="18" text="TRANSPORT, EQUIPMENT FOR ANIMALS">
+		<division id="1" text="LAND VEHICLES">
+			<section id="1" aux="">Vehicles propelled by human or animal power (except <ref>18.1.5</ref> and <ref>18.1.14</ref>)</section>
+			<section id="5" aux="">Bicycles, motorcycles, motor scooters, tricycles</section>
+			<section id="7" aux="">Motor road vehicles</section>
+			<section id="11" aux="">Rail vehicles, trains, tramcars</section>
+			<section id="14" aux="">Other land vehicles</section>
+			<section id="21">Tyres, tyre prints, snow chains, axles with or without wheels, steering wheels, radiators, exhausts, shock absorbers for land vehicles<note>Includes also any other parts of land vehicles not classified in another category or division.</note></section>
+			<section id="23">Stylized land vehicles</section>
+			<section id="25">Other means of transport not classified in divisions <ref>18.3</ref> and <ref>18.5</ref><notes>
+					<note>Including cable cars, ski lifts.</note>
+					<note>Not including escalators (<ref>7.3.15</ref>) and conveyor belts (<ref>15.1.7</ref>).</note>
+				</notes></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>18.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>18.1.1</ref></head>
+				<auxiliary id="2">Chariots for racing or combat, horse-drawn carriages with two wheels</auxiliary>
+				<auxiliary id="3">Horse-drawn carriages or chariots with four or more wheels</auxiliary>
+				<head>Auxiliary Section Associated with Principal Section <ref>18.1.5</ref></head>
+				<auxiliary id="6">Sidecars, bicycle trailers</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>18.1.7</ref></head>
+				<auxiliary id="8">Lorries, coaches, tractors, trolleybuses</auxiliary>
+				<auxiliary id="9">Motor cars</auxiliary>
+				<head>Auxiliary Section Associated with Principal Section <ref>18.1.11</ref></head>
+				<auxiliary id="12">Locomotives</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>18.1.14</ref></head>
+				<auxiliary id="15">Road rollers, self-propelled road construction or building site vehicles or machines</auxiliary>
+				<auxiliary id="16">Lifts, forklift trucks</auxiliary>
+				<auxiliary id="17">Toboggans, sledges, other vehicles for snow, self-propelled machines for snow</auxiliary>
+				<auxiliary id="18">Caravans, motor homes</auxiliary>
+				<auxiliary id="19">Prams, pushchairs, caddies, scooters, supermarket trolleys, wheelbarrows</auxiliary>
+				<auxiliary id="20">Wheelchairs</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="2" text="EQUIPMENT FOR ANIMALS">
+			<section id="1">Horseshoes<note>Including horseshoe-shaped magnets.</note></section>
+			<section id="7" aux="">Equipment for horses (except <ref>18.2.1</ref>)</section>
+			<section id="17" aux="">Equipment for dogs and cats</section>
+			<section id="25">Equipment for other animals</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>18.2</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>18.2.7</ref></head>
+				<auxiliary id="9">Stirrups, spurs</auxiliary>
+				<auxiliary id="11">Harness</auxiliary>
+				<auxiliary id="13">Saddles</auxiliary>
+				<auxiliary id="15">Whips, hunting crops</auxiliary>
+				<head>Auxiliary Section Associated with Principal Section <ref>18.2.17</ref></head>
+				<auxiliary id="18">Collars and leashes for dogs and cats</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="VEHICLES FOR USE ON WATER AND AMPHIBIOUS VEHICLES">
+			<section id="1">Rowing boats, canoes, gondolas, dinghies, kayaks</section>
+			<section id="2" aux="">Sailing boats, sailboards</section>
+			<section id="14" aux="">Motor boats and ships</section>
+			<section id="21">Sails, portholes, oars<note>Includes also any other parts of boats not classified in another category, division or section.</note></section>
+			<section id="23">Fanciful or stylized boats</section>
+			<section id="25">Other means of transport on water<note>Including floating docks, amphibious vehicles and air- cushion vehicles.</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>18.3</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>18.3.2</ref></head>
+				<auxiliary id="3">Viking boats, galleys, boats with a single square sail (set on a yard slung horizontally from the mast)</auxiliary>
+				<auxiliary id="5">Ancient sailing boats, with a pronounced sheer, and towering superstructures fore and aft</auxiliary>
+				<auxiliary id="7">Large sailing boats on long slender lines, clippers</auxiliary>
+				<auxiliary id="9">Other sailing boats</auxiliary>
+				<auxiliary id="10">Sailboards, surfboards</auxiliary>
+				<auxiliary id="13">Mixed ships (sail and steam)</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>18.3.14</ref></head>
+				<auxiliary id="15">Liners</auxiliary>
+				<auxiliary id="16">Submarines</auxiliary>
+				<auxiliary id="17">Other motor boats or vessels, trawlers, tugs<note>Including barges with or without motors.</note></auxiliary>
+				<auxiliary id="18">Ships' funnels</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="4" text="ANCHORS; BUOYS OR LIFEBELTS">
+			<section id="1" aux="">Anchors; buoys or lifebelts</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>18.4</ref></text>
+				<head>(associated with Principal Section <ref>18.4.1</ref>)</head>
+				<auxiliary id="2">Anchors</auxiliary>
+				<auxiliary id="3">Crossed anchors</auxiliary>
+				<auxiliary id="11">Buoys or lifebelts</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="AERIAL OR SPACE VEHICLES">
+			<section id="1" aux="">Aeroplanes, helicopters<notes>
+					<note>Including parts of aeroplanes (tails, wings, cockpits, etc.).</note>
+					<note>Not including propellers for aircraft (<ref>15.1.13</ref>).</note>
+				</notes></section>
+			<section id="5" aux="">Other aerial vehicles</section>
+			<section id="10">Space rockets and capsules, artificial satellites</section>
+			<section id="11">Fantastic spaceships, flying saucers</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>18.5</ref></text>
+				<head>Auxiliary Section Associated with Principal Section <ref>18.5.1</ref></head>
+				<auxiliary id="3">Stylized aeroplanes</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>18.5.5</ref></head>
+				<auxiliary id="6">Balloons, captive balloons, dirigible ballons</auxiliary>
+				<auxiliary id="7">Kites, delta-wing gliders</auxiliary>
+				<auxiliary id="8">Parachutes</auxiliary>
+				<auxiliary id="9">Quadcopter drones</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="TRAFFIC SIGNS AND INDICATOR BOARDS">
+			<section id="1" aux="">Road or railway traffic signs</section>
+			<section id="22" aux="">Water or air traffic signs</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>18.7</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>18.7.1</ref></head>
+				<auxiliary id="9">Direction indicator boards or posts, business name plates, name and number plates of streets</auxiliary>
+				<auxiliary id="11">Road or railway traffic lights</auxiliary>
+				<auxiliary id="13">Milestones</auxiliary>
+				<auxiliary id="20">Other road or railway traffic signs</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>18.7.1</ref>, <ref>18.7.22</ref></head>
+				<auxiliary id="19">Semaphores</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>18.7.22</ref></head>
+				<auxiliary id="23">Signal buoys</auxiliary>
+				<auxiliary id="25">Other water or air traffic signs</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="19" text="CONTAINERS AND PACKING, REPRESENTATIONS OF MISCELLANEOUS PRODUCTS">
+		<division id="1" text="LARGE CONTAINERS">
+			<note>Not including containers classified in <ref>19.9</ref>.</note>
+			<section id="1" aux="">Large cylindrical or elliptical containers (such as tanks, oxygen tanks, gas bottles, barrels)</section>
+			<section id="3" aux="">Large non-cylindrical or non-elliptical containers (such as packing cases, crates, skips)</section>
+			<section id="4" aux="">Tins and cans, pails, watering cans<note>Not including hermetically sealed tins (<ref>19.3.1</ref> or <ref>19.3.3</ref>).</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>19.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>19.1.1</ref></head>
+				<auxiliary id="5">Barrels lying horizontally</auxiliary>
+				<auxiliary id="6">Barrels standing upright</auxiliary>
+				<auxiliary id="7">Barrels viewed from the front</auxiliary>
+				<auxiliary id="8">Vats, wooden buckets, milking pails</auxiliary>
+				<head>Auxiliary Section Associated with Principal Section <ref>19.1.3</ref></head>
+				<auxiliary id="11">Large sacks for transporting merchandise</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>19.1.1</ref>, <ref>19.1.3</ref></head>
+				<auxiliary id="12">Baskets, including baskets carried on the back (dossers), portable bottle crates</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>19.1.1</ref>-<ref>19.1.4</ref></head>
+				<auxiliary id="25">Other large containers</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="SMALL CONTAINERS">
+			<note>Not including containers classified in <ref>11.3</ref>, <ref>19.7</ref>, <ref>19.9</ref> or <ref>19.11</ref>.</note>
+			<section id="1" aux="">Small cylindrical or elliptical containers (such as tubes for pills or for lipsticks, pots for cosmetic cream, preserve tins, jars, cans)</section>
+			<section id="3" aux="">Small non-cylindrical or non-elliptical containers</section>
+			<section id="6" aux="">Coffee or tea pods</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>19.3</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>19.3.3</ref></head>
+				<auxiliary id="4">Letter boxes</auxiliary>
+				<auxiliary id="5">Sachets</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>19.3.1</ref>, <ref>19.3.3</ref>, <ref>19.3.6</ref></head>
+				<auxiliary id="8">Piggy banks, money boxes</auxiliary>
+				<auxiliary id="9">Small open containers</auxiliary>
+				<auxiliary id="11">Wrapped gifts or presents</auxiliary>
+				<auxiliary id="15">Tubes or bottles with their wrappers</auxiliary>
+				<auxiliary id="21">Tubes pinched at one end</auxiliary>
+				<auxiliary id="24">Paper or card prepared for assembling into small containers</auxiliary>
+				<auxiliary id="25">Other small containers</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="BOTTLES, FLASKS">
+			<section id="1" aux="">Bottles or flasks in circular or elliptical horizontal cross section<img src="vi190701.png"/></section>
+			<section id="2" aux="">Bottles or flasks in horizontal cross section other than circular or elliptical<img src="vi190702.png"/></section>
+			<section id="6" aux="">Bottles or flasks representing a human being, an animal, part of a human body or of an animal's body, or an inanimate object<img src="vi190706.png"/></section>
+			<section id="7" aux="">Bottles or flasks with handle<img src="vi190707.png"/></section>
+			<section id="25">Other bottles or flasks<img src="vi190725.png"/></section>
+			<section id="26">Feeding bottles</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>19.7</ref></text>
+				<head>(associated with Principal Sections <ref>19.7.1</ref>-<ref>19.7.7</ref>)</head>
+				<auxiliary id="9">Bottles or flasks, slender<img src="vi190709.png"/></auxiliary>
+				<auxiliary id="10">Bottles or flasks, squat<img src="vi190710.png"/></auxiliary>
+				<auxiliary id="12">Bottles or flasks without neck<img src="vi190712.png"/></auxiliary>
+				<auxiliary id="13">Bottles or flasks with sloping or horizontal neck<img src="vi190713.png"/></auxiliary>
+				<auxiliary id="16">Bottles or flasks with inward-curving sides<img src="vi190716.png"/></auxiliary>
+				<auxiliary id="17">Bottles or flasks with bulging, protruding or rounded sides<img src="vi190717.png"/></auxiliary>
+				<auxiliary id="20">Bottles or flasks of conical shape<img src="vi190720.png"/></auxiliary>
+				<auxiliary id="22">Bottles or flasks with vertical, horizontal or other ribs<img src="vi190722.png"/></auxiliary>
+				<auxiliary id="23">Bottles or flasks with surface relief other than ribs<img src="vi190723.png"/></auxiliary>
+				<auxiliary id="24">Bottles or flasks in wicker casing<img src="vi190724.png"/></auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="8" text="PARTS OR ACCESSORIES OF BOTTLES">
+			<section id="1" aux="">Parts or accessories of bottles<notes>
+					<note>Including pouring devices and teats for babies' bottles.</note>
+					<note>Not including bottle openers and corkscrews (<ref>11.1.10</ref>).</note>
+				</notes></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>19.8</ref></text>
+				<head>(associated with Principal Section <ref>19.8.1</ref>)</head>
+				<auxiliary id="2">Bottle necks</auxiliary>
+				<auxiliary id="5">Stoppers, corks</auxiliary>
+				<auxiliary id="7">Sealing capsules</auxiliary>
+				<auxiliary id="25">Other parts or accessories of bottles</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="9" text="AMPHORAE, PITCHERS, VASES, FLOWER POTS, FLOWER STANDS">
+			<section id="1" aux="">Amphorae, pitchers, vases, flower pots, flower stands</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>19.9</ref></text>
+				<head>(associated with Principal Section <ref>19.9.1</ref>)</head>
+				<auxiliary id="2">Amphorae with or without handles, pitchers</auxiliary>
+				<auxiliary id="3">Flower vases, decorative vases</auxiliary>
+				<auxiliary id="7">Flower pots or plant-growing pots</auxiliary>
+				<auxiliary id="9">Flower stands, plant boxes</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="10" text="COFFINS, FUNERARY URNS"/>
+		<division id="11" text="RECEPTACLES FOR LABORATORY USE AND FOR PHARMACY">
+			<section id="1" aux="">Mortars<note>Including mortars for kitchen use.</note></section>
+			<section id="4" aux="">Receptacles for laboratory use and for pharmacy</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>19.11</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>19.11.4</ref></head>
+				<auxiliary id="5">Retorts, spherical or ovoid</auxiliary>
+				<auxiliary id="7">Triangular retorts</auxiliary>
+				<auxiliary id="9">Receptacles of spherical shape (balloon flasks)</auxiliary>
+				<auxiliary id="11">Receptacles of triangular shape</auxiliary>
+				<auxiliary id="13">Test tubes</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>19.11.1</ref>, <ref>19.11.4</ref></head>
+				<auxiliary id="25">Other receptacles for laboratory use and for pharmacy</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="13" text="MEDICAL OR SURGICAL APPARATUS, INSTRUMENTS OR UTENSILS, PROSTHESES, MEDICINES">
+			<section id="1" aux="">Medical or surgical apparatus, instruments or utensils, prostheses, medicines</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>19.13</ref></text>
+				<head>(associated with Principal Section <ref>19.13.1</ref>)</head>
+				<auxiliary id="3">Hypodermic syringes</auxiliary>
+				<auxiliary id="5">Massage apparatus</auxiliary>
+				<auxiliary id="7">Prostheses</auxiliary>
+				<auxiliary id="13">Condoms, menstrual cups</auxiliary>
+				<auxiliary id="15">Plasters, bandages</auxiliary>
+				<auxiliary id="21">Phials, capsules, pills, tablets, suppositories</auxiliary>
+				<auxiliary id="22">Stethoscopes</auxiliary>
+				<auxiliary id="23">Surgical masks</auxiliary>
+				<auxiliary id="25">Other medical or surgical apparatus, instruments or utensils</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="19" text="REPRESENTATIONS OF MISCELLANEOUS PRODUCTS">
+			<note>Includes all representations of products not classified in other categories, divisions and sections, such as coal, coke, briquettes, ingots.</note>
+		</division>
+	</category>
+	<category id="20" text="WRITING, DRAWING OR PAINTING MATERIALS, OFFICE REQUISITES, STATIONERY AND BOOKSELLERS' GOODS">
+		<division id="1" text="WRITING, DRAWING OR PAINTING MATERIALS, SMALL OFFICE REQUISITES">
+			<section id="1" aux="">Writing, drawing or painting materials, including artists' palette knives (except <ref>20.1.15</ref> and <ref>20.1.17</ref>)</section>
+			<section id="15" aux="">Artists' easels, drawing boards, blackboards, slates, artists' palettes</section>
+			<section id="17" aux="">Other small office requisites<notes>
+					<note>Includes in particular paper clips, pencil sharpeners, adhesive tape dispensers, inking pads, toner cartridges.</note>
+					<note>Not including drawing pins (<ref>14.3.1</ref>) and office requisites classified in <ref>17.5.1</ref> and in division <ref>20.5</ref>.</note>
+				</notes></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>20.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>20.1.1</ref></head>
+				<auxiliary id="3">Pencils, pens, pen nibs, fountain pens, felt-tip pens</auxiliary>
+				<auxiliary id="5">Paint brushes</auxiliary>
+				<auxiliary id="9">Painters' rollers</auxiliary>
+				<auxiliary id="11">Other writing, drawing or painting materials<note>Not including paint sprayguns (<ref>15.1.21</ref>).</note></auxiliary>
+				<head>Auxiliary Section Associated with Principal Section <ref>20.1.15</ref></head>
+				<auxiliary id="16">Clapperboards</auxiliary>
+				<head>Auxiliary Section Associated with Principal Section <ref>20.1.17</ref></head>
+				<auxiliary id="19">Embossed stamps or rubber stamps</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="PAPERS, DOCUMENTS">
+			<section id="1">Parchments with furled or fringed edges</section>
+			<section id="3">Calendars</section>
+			<section id="5">Other documents bearing handwritten or printed texts, or tables</section>
+			<section id="7">Plans, schematic drawings, diagrams, curves, outlines</section>
+			<section id="11">Cards, card indexes, punched cards or tapes</section>
+			<section id="13">Envelopes</section>
+			<section id="14">Visiting cards</section>
+			<section id="15">Tie-on labels</section>
+			<section id="16">Bank, credit or identification cards, bar-coded or not, magnetic or not</section>
+			<section id="21">Postage stamps</section>
+			<section id="23">Bank notes</section>
+			<section id="24">Crushed or crumpled paper, torn paper</section>
+			<section id="25">Paper in rolls, wallpaper, other papers and documents<note>Including toilet paper and paper towels.</note></section>
+		</division>
+		<division id="7" text="BOOKS, BOOKBINDINGS, NEWSPAPERS">
+			<section id="1" aux="">Books, magazines, newspapers, bookbindings, binders<note>Including open books, magazines and newspapers.</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>20.7</ref></text>
+				<head>(associated with Principal Section <ref>20.7.1</ref>)</head>
+				<auxiliary id="2">Books, magazines, newspapers</auxiliary>
+				<auxiliary id="5">Bookbindings, binders</auxiliary>
+				<auxiliary id="7">Headings of newspapers or magazines</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="21" text="GAMES, TOYS, SPORTING ARTICLES, ROUNDABOUTS">
+		<division id="1" text="GAMES, TOYS">
+			<section id="1" aux="">Packs of cards, playing cards, figures on playing cards<note>Hearts and clubs will be placed in <ref>2.9.1</ref> and <ref>5.3.6</ref> respectively.</note></section>
+			<section id="9">Playing dice, dominoes</section>
+			<section id="11">Draughtboards, chessboards, crosswords<note>Not including backgrounds in check pattern (<ref>25.7.1</ref>).</note></section>
+			<section id="13">Chessmen</section>
+			<section id="14">Puzzles and their constitutive elements</section>
+			<section id="15">Building games, pieces for building games</section>
+			<section id="16">Balloons</section>
+			<section id="17">Wind mills (girandoles)</section>
+			<section id="18">Video game consoles and controllers</section>
+			<section id="19">Magic wands</section>
+			<section id="20">Christmas baubles</section>
+			<section id="25">Other games or toys</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>21.1</ref></text>
+				<head>(associated with Principal Section <ref>21.1.1</ref>)</head>
+				<auxiliary id="2">Spade (suit)</auxiliary>
+				<auxiliary id="3">Diamond (suit)</auxiliary>
+				<auxiliary id="4">Four suits together (heart, spade, diamond, club)</auxiliary>
+				<auxiliary id="5">Figures of King, Queen or Jack</auxiliary>
+				<auxiliary id="7">Packs of cards, playing cards</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="SPORTING ARTICLES, ROUNDABOUTS">
+			<section id="1">Footballs and other balls, shuttlecocks</section>
+			<section id="3">Skittles</section>
+			<section id="5">Rackets</section>
+			<section id="7">Golf clubs and bags, hockey sticks, polo mallets</section>
+			<section id="9">Skis, ski tips, ski sticks</section>
+			<section id="10">Snowboards</section>
+			<section id="11">Ice or roller skates, skateboards</section>
+			<section id="13">Dumb-bells, weights for lifting</section>
+			<section id="14">Cricket stumps and bats</section>
+			<section id="15">Tackle for fishing and hunting (except <ref>21.3.16</ref>)<notes>
+					<note>Including tackle for underwater fishing.</note>
+					<note>Not including arms classified in divisions <ref>23.1</ref> and <ref>23.3</ref>.</note>
+				</notes></section>
+			<section id="16">Nets for fishing, hunting or games</section>
+			<section id="17">Goals for football and other team sports</section>
+			<section id="19">Roundabouts, slides, swings, seesaws</section>
+			<section id="20">Diving masks, snorkels, flippers</section>
+			<section id="21">Targets</section>
+			<section id="22">Table football (sporting articles)</section>
+			<section id="23">Boxing gloves</section>
+			<section id="24">Billiard tables and billiard cues</section>
+			<section id="25">Other sporting articles<notes>
+					<note>Including gymnastic apparatus and instruments.</note>
+					<note>Not including ice-axes (<ref>14.9.5</ref>), bows (<ref>23.1.5</ref>), arrows and darts, which are classified in division <ref>24.15</ref>, javelins (<ref>23.1.1</ref>), sailboards (<ref>18.3.2</ref>).</note>
+				</notes></section>
+		</division>
+	</category>
+	<category id="22" text="MUSICAL INSTRUMENTS AND THEIR ACCESSORIES, MUSIC ACCESSORIES, BELLS, PICTURES, SCULPTURES">
+		<division id="1" text="MUSICAL INSTRUMENTS, MUSICAL INSTRUMENT ACCESSORIES, MUSIC ACCESSORIES">
+			<section id="1">Percussion instruments<note>Not including bells, which are classified in division <ref>22.3</ref>.</note></section>
+			<section id="5" aux="">Wind instruments, whistles</section>
+			<section id="10" aux="">Keyboard instruments<note>Not including accordions (<ref>22.1.25</ref>).</note></section>
+			<section id="15" aux="">Stringed instruments</section>
+			<section id="21" aux="">Musical instrument accessories, music accessories<note>Including in particular drumsticks, bows, tuning forks, metronomes, instrument holders, music stands, special cases for musical instruments and batons (for orchestra conductors).</note></section>
+			<section id="25">Other musical instruments</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>22.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>22.1.5</ref></head>
+				<auxiliary id="6">Brass instruments (except A <ref>22.1.7</ref>)</auxiliary>
+				<auxiliary id="7">Hunting horns</auxiliary>
+				<auxiliary id="8">Woodwind instruments, bagpipes</auxiliary>
+				<head>Auxiliary Section Associated with Principal Section <ref>22.1.10</ref></head>
+				<auxiliary id="11">Pipe organs</auxiliary>
+				<head>Auxiliary Section Associated with Principal Section <ref>22.1.15</ref></head>
+				<auxiliary id="16">Lyres, harps</auxiliary>
+				<head>Auxiliary Section Associated with Principal Section <ref>22.1.21</ref></head>
+				<auxiliary id="22">Tuning forks</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="BELLS">
+			<section id="1" aux="">Bells</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>22.3</ref></text>
+				<head>(associated with Principal Section <ref>22.3.1</ref>)</head>
+				<auxiliary id="5">One bell</auxiliary>
+				<auxiliary id="6">Two bells</auxiliary>
+				<auxiliary id="7">Three bells</auxiliary>
+				<auxiliary id="8">More than three bells</auxiliary>
+				<auxiliary id="21">Small globular bells</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="PICTURES, SCULPTURES">
+			<section id="1" aux="">Pictures</section>
+			<section id="10" aux="">Sculptures representing human beings</section>
+			<section id="19" aux="">Sculptures representing animals</section>
+			<section id="25">Other sculptures<note>Including abstract sculptures.</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>22.5</ref></text>
+				<head>Auxiliary Section Associated with Principal Section <ref>22.5.1</ref></head>
+				<auxiliary id="3">Famous pictures</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>22.5.10</ref></head>
+				<auxiliary id="12">Sculptures representing a woman</auxiliary>
+				<auxiliary id="13">Sculptures representing a man</auxiliary>
+				<auxiliary id="14">Sculptures representing a child</auxiliary>
+				<auxiliary id="15">Sculptures representing a group of human beings</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>22.5.10</ref>, <ref>22.5.19</ref></head>
+				<auxiliary id="17">Equestrian sculptures</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="23" text="ARMS, AMMUNITION, ARMOUR">
+		<note>Not including military tanks (<ref>18.1.14</ref>), military aircraft (<ref>18.5.1</ref>) and warships, which are classified in division <ref>18.3</ref>.</note>
+		<division id="1" text="SIDE ARMS, OTHER WEAPONS NOT BEING FIREARMS">
+			<section id="1">Side arms, spears, swords, daggers<note>Not including battle-axes (<ref>14.7.2</ref>).</note></section>
+			<section id="5">Bows, quivers<note>Arrows are classified in division <ref>24.15</ref>.</note></section>
+			<section id="7">Crossbows<note>Arrows are classified in division <ref>24.15</ref>.</note></section>
+			<section id="25">Other weapons not being firearms<note>Includes in particular clubs, truncheons, boomerangs, catapults.</note></section>
+		</division>
+		<division id="3" text="FIREARMS, AMMUNITION, EXPLOSIVES">
+			<section id="1" aux="">Firearms</section>
+			<section id="10" aux="">Ammunition, explosives</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>23.3</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>23.3.1</ref></head>
+				<auxiliary id="2">Cannons, self-propelled cannons, rocket launchers</auxiliary>
+				<auxiliary id="3">Rifles, sub-machine guns, machine guns</auxiliary>
+				<auxiliary id="5">Pistols, revolvers</auxiliary>
+				<auxiliary id="7">Other firearms</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>23.3.10</ref></head>
+				<auxiliary id="11">Lead-shot cartridges</auxiliary>
+				<auxiliary id="13">Ball cartridges</auxiliary>
+				<auxiliary id="15">Shells, rockets</auxiliary>
+				<auxiliary id="17">Grenades, bombs, dynamite<note>Including exploding bombs with sparks.</note></auxiliary>
+				<auxiliary id="25">Other ammunition or explosives</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="ARMOUR">
+			<section id="1" aux="">Armour</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>23.5</ref></text>
+				<head>(associated with Principal Section <ref>23.5.1</ref>)</head>
+				<auxiliary id="5">Helmets being parts of armour</auxiliary>
+				<auxiliary id="11">Other parts of armour</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="24" text="HERALDRY, COINS, EMBLEMS, SYMBOLS">
+		<division id="1" text="SHIELDS">
+			<section id="1" aux="">Shields containing neither a figurative element nor an inscription<img src="vi240101.png"/></section>
+			<section id="3" aux="">Shields containing representations of geometrical figures or solids, lines, bands or partitions<img src="vi240103.png"/></section>
+			<section id="5" aux="">Shields containing other figurative elements or inscriptions</section>
+			<section id="17" aux="">Shields with figurative elements or inscriptions placed outside</section>
+			<section id="23" aux="">Several shields<img src="vi240123.png"/></section>
+			<section id="25" aux="">Shields of unusual shape<img src="vi240125.png"/></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>24.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>24.1.5</ref></head>
+				<auxiliary id="7">Shields containing representations of heavenly bodies or natural phenomena<img src="vi240107.png"/></auxiliary>
+				<auxiliary id="8">Shields containing representations of human beings or parts of the human body, with or without armour<img src="vi240108.png"/></auxiliary>
+				<auxiliary id="9">Shields containing representations of animals or parts of animals' bodies<img src="vi240109.png"/></auxiliary>
+				<auxiliary id="10">Shields containing representations of plants<img src="vi240110.png"/></auxiliary>
+				<auxiliary id="11">Shields containing representations of landscapes, dwellings, buildings or structural works<img src="vi240111.png"/></auxiliary>
+				<auxiliary id="12">Shields containing representations of manufactured or industrial articles<img src="vi240112.png"/></auxiliary>
+				<auxiliary id="13">Shields containing other figurative elements<img src="vi240113.png"/></auxiliary>
+				<auxiliary id="15">Shields containing inscriptions<img src="vi240115.png"/></auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>24.1.1</ref>-<ref>24.1.25</ref></head>
+				<auxiliary id="16">Incomplete shields</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>24.1.17</ref></head>
+				<auxiliary id="18">Shields surmounted by figurative elements or inscriptions<img src="vi240118.png"/></auxiliary>
+				<auxiliary id="19">Shields with supporters<img src="vi240119.png"/></auxiliary>
+				<auxiliary id="20">Shields with figurative elements or inscriptions placed outside in any other way<img src="vi240120.png"/></auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="SEALS, STAMPS">
+			<section id="1" aux="">Seals or stamps</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>24.3</ref></text>
+				<head>(associated with Principal Section <ref>24.3.1</ref>)</head>
+				<auxiliary id="2">Seals or stamps attached or applied to a document, ribbon or other object</auxiliary>
+				<auxiliary id="7">Seals or stamps, circular</auxiliary>
+				<auxiliary id="8">Seals or stamps, elliptical</auxiliary>
+				<auxiliary id="9">Seals or stamps having some other form</auxiliary>
+				<auxiliary id="11">Seals or stamps with representations of heavenly bodies or natural phenomena</auxiliary>
+				<auxiliary id="12">Seals or stamps with representations of human beings or parts of the human body</auxiliary>
+				<auxiliary id="13">Seals or stamps with representations of animals or parts of animals' bodies</auxiliary>
+				<auxiliary id="14">Seals or stamps with representations of plants</auxiliary>
+				<auxiliary id="15">Seals or stamps with representations of landscapes, dwellings, buildings or structural works</auxiliary>
+				<auxiliary id="16">Seals or stamps with representations of manufactured or industrial articles</auxiliary>
+				<auxiliary id="17">Seals or stamps with representations of geometrical figures or solids</auxiliary>
+				<auxiliary id="18">Seals or stamps with inscriptions</auxiliary>
+				<auxiliary id="19">Seals or stamps with other figurative elements</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="MEDALS, COINS, DECORATIONS, ORDERS">
+			<section id="1" aux="">One medal or coin</section>
+			<section id="5">Two medals or coins</section>
+			<section id="7">More than two medals or coins</section>
+			<section id="20" aux="">Decorations, orders</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>24.5</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>24.5.1</ref></head>
+				<auxiliary id="2">One medal or coin with the representation of a human head or a human being</auxiliary>
+				<auxiliary id="3">One medal or coin with some other figurative element</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>24.5.20</ref></head>
+				<auxiliary id="21">Golden fleece</auxiliary>
+				<auxiliary id="25">Other decorations or orders</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="FLAGS">
+			<section id="1" aux="">One flag</section>
+			<section id="3" aux="">Two or more flags</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>24.7</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>24.7.3</ref></head>
+				<auxiliary id="5">Flags in clusters</auxiliary>
+				<auxiliary id="11">Flags in the form of a banderole</auxiliary>
+				<auxiliary id="21">Several flags on the same flagstaff, on the same cable</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>24.7.1</ref>, <ref>24.7.3</ref></head>
+				<auxiliary id="13">Flags of which the part farthest from the staff is rounded or tapers to a point or swallow tail</auxiliary>
+				<auxiliary id="15">Flags in the form of a triangle</auxiliary>
+				<auxiliary id="23">Stylized flags</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="9" text="CROWNS, DIADEMS">
+			<section id="1" aux="">Crowns closed at the top (by cap of estate or chapeau)<img src="vi240901.png"/></section>
+			<section id="2" aux="">Crowns open at the top<img src="vi240902.png"/></section>
+			<section id="3" aux="">Stylized or fanciful crowns<img src="vi240903.png"/></section>
+			<section id="4">Diadems<img src="vi240904.png"/></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>24.9</ref></text>
+				<head>(associated with Principal Sections <ref>24.9.1</ref>-<ref>24.9.3</ref>)</head>
+				<auxiliary id="5">One crown</auxiliary>
+				<auxiliary id="6">Two or more crowns</auxiliary>
+				<auxiliary id="7">Crowns with spheres on the tips of the points<img src="vi240907.png"/></auxiliary>
+				<auxiliary id="8">Crowns having the upper rim indented to resemble towers or battlements<img src="vi240908.png"/></auxiliary>
+				<auxiliary id="9">Crowns having three triangular points<img src="vi240909.png"/></auxiliary>
+				<auxiliary id="10">Crowns having more than three triangular points<img src="vi240910.png"/></auxiliary>
+				<auxiliary id="11">Crowns with points in the form of arrows<img src="vi240911.png"/></auxiliary>
+				<auxiliary id="12">Crowns with foliage dominant<img src="vi240912.png"/></auxiliary>
+				<auxiliary id="13">Crowns surmounted with a cross<img src="vi240913.png"/></auxiliary>
+				<auxiliary id="14">Crowns accompanied by a letter, monogram or numeral(s)<img src="vi240914.png"/></auxiliary>
+				<auxiliary id="16">Crowns accompanied by another inscription<img src="vi240916.png"/></auxiliary>
+				<auxiliary id="20">Crowns with representations of human beings or parts of the human body<img src="vi240920.png"/></auxiliary>
+				<auxiliary id="21">Crowns with representations of animals or parts of animals' bodies<img src="vi240921.png"/></auxiliary>
+				<auxiliary id="22">Crowns with representations of plants<img src="vi240922.png"/></auxiliary>
+				<auxiliary id="23">Crowns with representations of manufactured or industrial articles<img src="vi240923.png"/></auxiliary>
+				<auxiliary id="24">Crowns with another figurative element<img src="vi240924.png"/></auxiliary>
+				<auxiliary id="25">Crowns presenting other characteristics<img src="vi240925.png"/></auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="11" text="EMBLEMS, INSIGNIA">
+			<section id="1">Roman ensigns, lictors' fasces, sceptres</section>
+			<section id="3">Staves with wings (Mercury's staff)</section>
+			<section id="5">Pastoral staffs, shepherds' crooks</section>
+			<section id="7">Neptune's trident</section>
+			<section id="11">Globes surmounted by a cross</section>
+			<section id="13">Mitres</section>
+			<section id="14">Mercury's helmet (with wings)</section>
+			<section id="15">Star of David</section>
+			<section id="16">Horns of plenty</section>
+			<section id="17">Chinese symbol of good luck (Ruyi)</section>
+			<section id="18">Signs, drawings or other figurative elements recognized as emblems or insignia</section>
+			<section id="21">Braid (as decoration of honour or rank), cockades<note>Not including chevrons, which are placed in the same section as angles (<ref>26.3.23</ref>).</note></section>
+			<section id="25">Other emblems or insignia<notes>
+					<note>Including evil eye.</note>
+					<note>Not including representations of the serpent and cup (<ref>3.11.1</ref>), the serpent and staff (<ref>3.11.1</ref>), imperial eagles (<ref>3.7.1</ref>) and torches (<ref>13.1.5</ref>).</note>
+				</notes></section>
+		</division>
+		<division id="13" text="CROSSES">
+			<section id="1" aux="">Greek cross, St. Andrew's cross<img src="vi241301.png"/></section>
+			<section id="2" aux="">Latin cross, tau cross<img src="vi241302.png"/></section>
+			<section id="3" aux="">Cross of Lorraine, Papal cross<img src="vi241303.png"/></section>
+			<section id="4" aux="">Maltese cross<img src="vi241304.png"/></section>
+			<section id="5" aux="">Crosses formed by inscriptions<img src="vi241305.png"/></section>
+			<section id="25" aux="">Other crosses<img src="vi241325.png"/></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>24.13</ref></text>
+				<head>(associated with Principal Sections <ref>24.13.1</ref>-<ref>24.13.25</ref>)</head>
+				<auxiliary id="9">Crosses formed by intersecting lines<img src="vi241309.png"/></auxiliary>
+				<auxiliary id="13">Crosses containing an inscription<img src="vi241313.png"/></auxiliary>
+				<auxiliary id="14">Crosses accompanied by an inscription<img src="vi241314.png"/></auxiliary>
+				<auxiliary id="17">Crosses containing a figurative element<img src="vi241317.png"/></auxiliary>
+				<auxiliary id="21">Crosses with rays or radiating lines<img src="vi241321.png"/></auxiliary>
+				<auxiliary id="22">Crosses within a circle or a polygon<img src="vi241322.png"/></auxiliary>
+				<auxiliary id="23">Crosses within a square or a rectangle<img src="vi241323.png"/></auxiliary>
+				<auxiliary id="24">Crosses within any other figurative element<img src="vi241324.png"/></auxiliary>
+				<auxiliary id="26">Incomplete crosses</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="15" text="ARROWS">
+			<note>Including darts.</note>
+			<section id="1" aux="">One arrow</section>
+			<section id="2" aux="">Two arrows, double-headed arrows</section>
+			<section id="3" aux="">More than two arrows</section>
+			<section id="21">Arrowheads<note>Not including arrowheads in the form of angles (<ref>26.3.23</ref>).</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>24.15</ref></text>
+				<head>(associated with Principal Sections <ref>24.15.1</ref>-<ref>24.15.3</ref>)</head>
+				<auxiliary id="5">Arrows with barbs</auxiliary>
+				<auxiliary id="7">Arrows combined with a letter, monogram or numeral(s)</auxiliary>
+				<auxiliary id="8">Arrows combined with any other inscription (except A <ref>24.15.17</ref>)</auxiliary>
+				<auxiliary id="11">Arrows combined with any other figurative element (except A <ref>24.15.13</ref> and A <ref>24.15.15</ref>)</auxiliary>
+				<auxiliary id="13">Arrows forming a circle, an arc of a circle or a ring</auxiliary>
+				<auxiliary id="15">Arrows forming any other geometrical figure</auxiliary>
+				<auxiliary id="17">Arrows formed by an inscription</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="17" text="SIGNS, NOTATIONS, SYMBOLS">
+			<section id="1" aux="">Punctuation marks</section>
+			<section id="3">Asterisks</section>
+			<section id="5" aux="">Mathematical signs</section>
+			<section id="10" aux="">Musical symbols</section>
+			<section id="15">Astronomical or astrological signs, signs of the zodiac, signs for masculine or feminine</section>
+			<section id="16">Prescription symbol (Rx)</section>
+			<section id="17">At-symbol (@)</section>
+			<section id="18">Currency symbols</section>
+			<section id="19">Recycling symbol</section>
+			<section id="20">Check signs</section>
+			<section id="21">Yin and yang symbol</section>
+			<section id="22">Peace symbol</section>
+			<section id="23">Prohibition symbol<note>Not including traffic signs and indicator boards (<ref>18.7</ref>).</note></section>
+			<section id="24">Pin icons</section>
+			<section id="25">Other signs, notations or symbols</section>
+			<section id="26">Power on/off symbols</section>
+			<section id="27">Barcodes, QR codes</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>24.17</ref></text>
+				<head>Auxiliary Section Associated with Principal Section <ref>24.17.1</ref></head>
+				<auxiliary id="2">Dots</auxiliary>
+				<auxiliary id="4">Exclamation marks, question marks</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>24.17.5</ref></head>
+				<auxiliary id="6">Several mathematical signs</auxiliary>
+				<auxiliary id="7">Mathematical signs combined with figures or letters</auxiliary>
+				<auxiliary id="8">Infinity symbol</auxiliary>
+				<auxiliary id="9">Other mathematical symbols</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>24.17.10</ref></head>
+				<auxiliary id="11">Treble clefs alone</auxiliary>
+				<auxiliary id="12">Notes alone</auxiliary>
+				<auxiliary id="13">Treble clefs with notes and stave or with stave alone</auxiliary>
+				<auxiliary id="14">Other musical symbols</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="25" text="ORNAMENTAL MOTIFS, SURFACES OR BACKGROUNDS WITH ORNAMENTS">
+		<division id="1" text="ORNAMENTAL MOTIFS">
+			<note>Not including ornamental motifs composed of plants, which are classified in division <ref>5.13</ref>, or horizontally elongated ornamental surfaces, which are classified in division <ref>25.3</ref>.</note>
+			<section id="1">Frontispieces (as a title page or on a label)</section>
+			<section id="5">Ornamental bands and borders (except <ref>25.1.9</ref>)</section>
+			<section id="6">Banderoles, cartouches</section>
+			<section id="9" aux="">Framework and frames</section>
+			<section id="15" aux="">Labels, collarettes (bottle-neck labels)<note>Not including tie-on labels (<ref>20.5.15</ref>).</note></section>
+			<section id="25">Other ornamental motifs</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>25.1</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>25.1.9</ref></head>
+				<auxiliary id="10">Complete framework and frames</auxiliary>
+				<auxiliary id="13">Partial frames, embellishments</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>25.1.15</ref></head>
+				<auxiliary id="17">Bottle collarettes (bottle-neck labels)</auxiliary>
+				<auxiliary id="18">Labels in the form of bands or rings</auxiliary>
+				<auxiliary id="19">Other labels</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="HORIZONTALLY ELONGATED ORNAMENTAL SURFACES">
+			<note>Not including elongated elliptical surfaces, which are classified in division <ref>26.1</ref>, elongated triangular surfaces, which are classified in division <ref>26.3</ref>, or elongated quadrilateral surfaces, which are classified in division <ref>26.4</ref>.</note>
+			<section id="1" aux="">Horizontally elongated surfaces</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>25.3</ref></text>
+				<head>(associated with Principal Section <ref>25.3.1</ref>)</head>
+				<auxiliary id="3">Elongated surfaces with two short sides convex or concave</auxiliary>
+				<auxiliary id="5">Elongated surfaces with one short side convex or concave</auxiliary>
+				<auxiliary id="7">Elongated surfaces with entasis on one or two long sides</auxiliary>
+				<auxiliary id="9">Elongated polygons<note>Not including triangles, which are classified in division <ref>26.3</ref>, or quadrilaterals, which are classified in division <ref>26.4</ref>.</note></auxiliary>
+				<auxiliary id="11">Elongated surfaces with one or two long sides concave</auxiliary>
+				<auxiliary id="13">Elongated surfaces with one or two long sides convex</auxiliary>
+				<auxiliary id="15">Elongated surfaces with one or more sides consisting of a series of arcs of circles or ellipses</auxiliary>
+				<auxiliary id="25">Other elongated surfaces</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="BACKGROUNDS DIVIDED INTO TWO OR FOUR">
+			<note>Includes backgrounds divided into two or four by lines or bands or by areas of different appearance.</note>
+			<section id="1">Backgrounds divided into two, vertically</section>
+			<section id="2">Backgrounds divided into two, horizontally</section>
+			<section id="3">Backgrounds divided into two, diagonally</section>
+			<section id="5">Backgrounds divided crosswise, vertically and horizontally</section>
+			<section id="6">Backgrounds divided crosswise, diagonally</section>
+			<section id="25">Other backgrounds divided into two or four</section>
+		</division>
+		<division id="7" text="SURFACES OR BACKGROUNDS COVERED WITH REPEATED GEOMETRICAL FIGURES, FIGURATIVE ELEMENTS OR INSCRIPTIONS">
+			<section id="1" aux="">Surfaces or backgrounds covered with repeated geometrical figures or designs</section>
+			<section id="15">Surfaces or backgrounds covered with hatching</section>
+			<section id="17">Surfaces or backgrounds covered with a repeated inscription</section>
+			<section id="20" aux="">Surfaces or backgrounds covered with lines or bands</section>
+			<section id="25">Surfaces or backgrounds covered with other repeated figurative elements<note>Not including surfaces covered with scattered leaves (<ref>5.3.16</ref>) or scattered flowers (<ref>5.5.23</ref>).</note></section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>25.7</ref></text>
+				<head>Auxiliary Sections Associated with Principal Section <ref>25.7.1</ref></head>
+				<auxiliary id="2">Surfaces or backgrounds covered with lozenge shapes</auxiliary>
+				<auxiliary id="3">Surfaces or backgrounds covered with squares or rectangles (except A <ref>25.7.4</ref>)</auxiliary>
+				<auxiliary id="4">Surfaces or backgrounds in check pattern</auxiliary>
+				<auxiliary id="5">Surfaces or backgrounds covered with polygons</auxiliary>
+				<auxiliary id="6">Surfaces or backgrounds covered with circles or ellipses</auxiliary>
+				<auxiliary id="7">Surfaces or backgrounds covered with dots</auxiliary>
+				<auxiliary id="8">Surfaces or backgrounds covered with other repeated geometrical figures or designs</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Section <ref>25.7.20</ref></head>
+				<auxiliary id="21">Surfaces or backgrounds covered with straight lines or bands</auxiliary>
+				<auxiliary id="22">Surfaces or backgrounds covered with wavy lines or bands</auxiliary>
+				<auxiliary id="23">Surfaces or backgrounds covered with lines or bands in zigzag or chevron pattern</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="12" text="SURFACES OR BACKGROUNDS COVERED WITH OTHER ORNAMENTS">
+			<section id="1">Surfaces or backgrounds covered with rays or radiating lines</section>
+			<section id="3">Moiré surfaces or backgrounds</section>
+			<section id="25">Surfaces or backgrounds covered with any other ornament</section>
+		</division>
+	</category>
+	<category id="26" text="GEOMETRICAL FIGURES AND SOLIDS">
+		<notes>
+			<note>Including geometrical figures and solids composed of human beings, animals, plants or objects.</note>
+			<note>Not including inscriptions forming geometrical figures, which are classified in division <ref>27.1</ref>.</note>
+		</notes>
+		<division id="1" text="CIRCLES, ELLIPSES">
+			<section id="1" aux="">Circles</section>
+			<section id="2" aux="">Ellipses</section>
+			<section id="4" aux="">Two circles, two ellipses, one inside the other</section>
+			<section id="5" aux="">More than two circles or ellipses, inside one another, spirals</section>
+			<section id="6" aux="">Several circles or ellipses, juxtaposed, tangential or intersecting</section>
+			<section id="7" aux="">Circles containing one or more ellipses</section>
+			<section id="8" aux="">Circles containing one or more polygons (except <ref>26.1.10</ref> and <ref>26.1.11</ref>)</section>
+			<section id="9" aux="">Ellipses containing one or more circles or polygons (except <ref>26.1.10</ref> and <ref>26.1.11</ref>)</section>
+			<section id="10" aux="">Circles or ellipses containing one or more triangles or lines forming an angle</section>
+			<section id="11" aux="">Circles or ellipses containing one or more quadrilaterals</section>
+			<section id="12" aux="">Circles or ellipses containing one or more other geometrical figures<note>Including circles or ellipses containing bent or straight lines (except <ref>26.1.10</ref>).</note></section>
+			<section id="26" aux="">Circles or ellipses with cutout areas</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>26.1</ref></text>
+				<head>Auxiliary Section Associated with Principal Sections <ref>26.1.1</ref>, <ref>26.1.2</ref>, <ref>26.1.8</ref>-<ref>26.1.12</ref>, <ref>26.1.26</ref></head>
+				<auxiliary id="3">One circle or ellipse</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>26.1.1</ref>, <ref>26.1.2</ref>, <ref>26.1.4</ref>-<ref>26.1.12</ref>, <ref>26.1.26</ref></head>
+				<auxiliary id="13">Circles or ellipses containing representations of heavenly bodies or natural phenomena</auxiliary>
+				<auxiliary id="14">Circles or ellipses containing representations of human beings or parts of the human body</auxiliary>
+				<auxiliary id="15">Circles or ellipses containing representations of animals, parts of animals' bodies or plants</auxiliary>
+				<auxiliary id="16">Circles or ellipses containing other figurative elements</auxiliary>
+				<auxiliary id="17">Circles or ellipses containing one or more numerals</auxiliary>
+				<auxiliary id="18">Circles or ellipses containing one or more letters</auxiliary>
+				<auxiliary id="19">Circles or ellipses with inscriptions projecting beyond the circumference</auxiliary>
+				<auxiliary id="20">Circles or ellipses containing inscriptions arranged along the radius or diameter</auxiliary>
+				<auxiliary id="21">Circles or ellipses containing inscriptions arranged in circular or elliptical form</auxiliary>
+				<auxiliary id="22">Circles or ellipses containing inscriptions arranged in some other form</auxiliary>
+				<auxiliary id="24">Circles or ellipses with dark surfaces or parts of surfaces</auxiliary>
+				<head>Auxiliary Section Associated with Principal Sections <ref>26.1.1</ref>, <ref>26.1.2</ref></head>
+				<auxiliary id="25">Circles or ellipses representing a halo</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="2" text="SEGMENTS OR SECTORS OF CIRCLES OR ELLIPSES">
+			<section id="1" aux="">Segments of circles or ellipses (except <ref>26.2.7</ref>)</section>
+			<section id="3" aux="">Sectors of circles or ellipses (except <ref>26.2.7</ref>)</section>
+			<section id="5" aux="">Joined or intersecting segments or sectors of circles or ellipses</section>
+			<section id="7" aux="">Semi-circles, semi-ellipses</section>
+			<section id="12" aux="">Segments or sectors of circles or ellipses, semi-circles or semi-ellipses containing one or more geometrical figures</section>
+			<section id="26" aux="">Segments or sectors of circles or ellipses, semi-circles or semi-ellipses with cutout areas</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>26.2</ref></text>
+				<head>(associated with Principal Sections <ref>26.2.1</ref>-<ref>26.2.12</ref>, <ref>26.2.26</ref>)</head>
+				<auxiliary id="13">Segments or sectors of circles or ellipses, semi-circles or semi-ellipses containing representations of heavenly bodies or natural phenomena</auxiliary>
+				<auxiliary id="14">Segments or sectors of circles or ellipses, semi-circles or semi-ellipses containing representations of human beings or parts of the human body</auxiliary>
+				<auxiliary id="15">Segments or sectors of circles or ellipses, semi-circles or semi-ellipses containing representations of animals, parts of animals' bodies or plants</auxiliary>
+				<auxiliary id="16">Segments or sectors of circles or ellipses, semi-circles or semi-ellipses containing other figurative elements</auxiliary>
+				<auxiliary id="17">Segments or sectors of circles or ellipses, semi-circles or semi-ellipses containing one or more numerals</auxiliary>
+				<auxiliary id="18">Segments or sectors of circles or ellipses, semi-circles or semi-ellipses containing one or more letters</auxiliary>
+				<auxiliary id="19">Segments or sectors of circles or ellipses, semi-circles or semi-ellipses with inscriptions projecting beyond the circumference</auxiliary>
+				<auxiliary id="24">Segments or sectors of circles or ellipses, semi-circles or semi-ellipses with dark surfaces or parts of surfaces</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="TRIANGLES, LINES FORMING AN ANGLE">
+			<section id="1" aux="">One triangle</section>
+			<section id="2" aux="">Two triangles, one inside the other</section>
+			<section id="3" aux="">More than two triangles, inside one another</section>
+			<section id="4" aux="">Several triangles, juxtaposed, joined or intersecting</section>
+			<section id="10" aux="">Triangles containing one or more circles, ellipses or polygons (except <ref>26.3.11</ref>)</section>
+			<section id="11" aux="">Triangles containing one or more quadrilaterals</section>
+			<section id="12" aux="">Triangles containing one or more other geometrical figures<note>Including triangles containing bent or straight lines.</note></section>
+			<section id="23">Lines or bands forming an angle<note>Including chevrons and arrowheads formed by lines or bands.</note></section>
+			<section id="26" aux="">Triangles with cutout areas</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>26.3</ref></text>
+				<head>(associated with Principal Sections <ref>26.3.1</ref>-<ref>26.3.4</ref>, <ref>26.3.10</ref>-<ref>26.3.12</ref>, <ref>26.3.26</ref>)</head>
+				<auxiliary id="5">Triangles pointing downwards</auxiliary>
+				<auxiliary id="6">Triangular figures with one or more convex or concave sides</auxiliary>
+				<auxiliary id="7">Triangular figures with one or more truncated or rounded angles</auxiliary>
+				<auxiliary id="13">Triangles containing representations of heavenly bodies or natural phenomena</auxiliary>
+				<auxiliary id="14">Triangles containing representations of human beings or parts of the human body</auxiliary>
+				<auxiliary id="15">Triangles containing representations of animals or parts of animals' bodies or plants</auxiliary>
+				<auxiliary id="16">Triangles containing other figurative elements</auxiliary>
+				<auxiliary id="17">Triangles containing one or more numerals</auxiliary>
+				<auxiliary id="18">Triangles containing one or more letters</auxiliary>
+				<auxiliary id="19">Triangles with inscriptions projecting beyond one or more of the sides thereof</auxiliary>
+				<auxiliary id="22">Triangles containing other inscriptions</auxiliary>
+				<auxiliary id="24">Triangles with dark surfaces or parts of surfaces</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="4" text="QUADRILATERALS">
+			<section id="1" aux="">Squares</section>
+			<section id="2" aux="">Rectangles</section>
+			<section id="3" aux="">Rhombs or squares standing on one of the corners thereof</section>
+			<section id="4" aux="">Other irregular parallelograms, trapezia and quadrilaterals, quadrilaterals containing one or more rounded corners</section>
+			<section id="7" aux="">Two quadrilaterals, one inside the other</section>
+			<section id="8" aux="">More than two quadrilaterals, inside one another</section>
+			<section id="9" aux="">Several quadrilaterals juxtaposed, joined or intersecting</section>
+			<section id="10" aux="">Quadrilaterals containing one or more circles, ellipses or polygons</section>
+			<section id="11" aux="">Quadrilaterals containing one or more triangles or lines forming an angle</section>
+			<section id="12" aux="">Quadrilaterals containing one or more other geometrical figures<note>Including quadrilaterals containing bent or straight lines (except <ref>26.4.11</ref>).</note></section>
+			<section id="26" aux="">Quadrilaterals with cutout areas</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>26.4</ref></text>
+				<head>Auxiliary Section Associated with Principal Sections <ref>26.4.1</ref>-<ref>26.4.4</ref>, <ref>26.4.10</ref>-<ref>26.4.12</ref>, <ref>26.4.26</ref></head>
+				<auxiliary id="5">One quadrilateral</auxiliary>
+				<head>Auxiliary Sections Associated with Principal Sections <ref>26.4.1</ref>-<ref>26.4.4</ref>, <ref>26.4.7</ref>-<ref>26.4.12</ref>, <ref>26.4.26</ref></head>
+				<auxiliary id="6">Quadrilateral figures with one or more convex or concave sides<note>Not including elongated surfaces with one or more convex or concave sides (<ref>25.3.1</ref>).</note></auxiliary>
+				<auxiliary id="13">Quadrilaterals containing representations of heavenly bodies or natural phenomena</auxiliary>
+				<auxiliary id="14">Quadrilaterals containing representations of human beings or parts of the human body</auxiliary>
+				<auxiliary id="15">Quadrilaterals containing representations of animals or parts of animals' bodies or plants</auxiliary>
+				<auxiliary id="16">Quadrilaterals containing other figurative elements</auxiliary>
+				<auxiliary id="17">Quadrilaterals containing one or more numerals</auxiliary>
+				<auxiliary id="18">Quadrilaterals containing one or more letters</auxiliary>
+				<auxiliary id="19">Quadrilaterals with inscriptions projecting beyond one or more of the sides thereof</auxiliary>
+				<auxiliary id="22">Quadrilaterals containing other inscriptions</auxiliary>
+				<auxiliary id="24">Quadrilaterals with dark surfaces or parts of surfaces</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="OTHER POLYGONS">
+			<note>Not including elongated polygons (<ref>25.3.1</ref>).</note>
+			<section id="1" aux="">One polygon</section>
+			<section id="2" aux="">Two polygons, one inside the other (except <ref>26.5.10</ref> and <ref>26.5.11</ref>)</section>
+			<section id="3" aux="">Several polygons, inside one another (except <ref>26.5.10</ref> and <ref>26.5.11</ref>)</section>
+			<section id="4" aux="">Several polygons, juxtaposed, joined or intersecting</section>
+			<section id="8" aux="">Polygons with one or more truncated or rounded angles</section>
+			<section id="9" aux="">Polygons containing one or more circles or ellipses</section>
+			<section id="10" aux="">Polygons containing one or more triangles or lines forming an angle</section>
+			<section id="11" aux="">Polygons containing one or more quadrilaterals</section>
+			<section id="12" aux="">Polygons containing one or more other geometrical figures<note>Including polygons containing bent or straight lines (except <ref>26.5.10</ref>).</note></section>
+			<section id="26" aux="">Polygons with cutout areas</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>26.5</ref></text>
+				<head>(associated with Principal Sections <ref>26.5.1</ref>-<ref>26.5.4</ref>, <ref>26.5.8</ref>-<ref>26.5.12</ref>, <ref>26.5.26</ref>)</head>
+				<auxiliary id="6">Polygonal figures with one or more convex or concave sides</auxiliary>
+				<auxiliary id="13">Polygons containing representations of heavenly bodies or natural phenomena</auxiliary>
+				<auxiliary id="14">Polygons containing representations of human beings or parts of the human body</auxiliary>
+				<auxiliary id="15">Polygons containing representations of animals or parts of animals' bodies or plants</auxiliary>
+				<auxiliary id="16">Polygons containing other figurative elements</auxiliary>
+				<auxiliary id="17">Polygons containing one or more numerals</auxiliary>
+				<auxiliary id="18">Polygons containing one or more letters</auxiliary>
+				<auxiliary id="19">Polygons with inscriptions projecting beyond the circumference</auxiliary>
+				<auxiliary id="22">Polygons containing other inscriptions</auxiliary>
+				<auxiliary id="24">Polygons with dark surfaces or parts of surfaces</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="DIFFERENT GEOMETRICAL FIGURES, JUXTAPOSED, JOINED OR INTERSECTING">
+			<section id="1">Circles or ellipses with one or more segments and/or sectors of circles or ellipses</section>
+			<section id="3">Circles or ellipses with one or more triangles and/or lines forming an angle</section>
+			<section id="4">Circles or ellipses with lines (except <ref>26.7.3</ref>)</section>
+			<section id="5">Circles or ellipses with one or more other quadrilaterals</section>
+			<section id="7">Circle or ellipses with one or more other polygons</section>
+			<section id="9">Segments or sectors of circles or ellipses with one or more triangles and/or lines forming an angle</section>
+			<section id="11">Segments or sectors of circles or ellipses with one or more quadrilaterals</section>
+			<section id="13">Segments or sectors of circles or ellipses with one or more other polygons</section>
+			<section id="15">Triangles or lines forming an angle with one or more quadrilaterals</section>
+			<section id="17">Triangles or lines forming an angle with one or more polygons other than quadrilaterals</section>
+			<section id="18">Triangles with lines</section>
+			<section id="19">Quadrilaterals with one or more polygons other than triangles</section>
+			<section id="20">Quadrilaterals with lines</section>
+			<section id="21">Polygons with lines</section>
+			<section id="25">Other combinations of different geometrical figures, juxtaposed, joined or intersecting<note>Including combinations of more than two different geometrical figures.</note></section>
+		</division>
+		<division id="11" text="LINES, BANDS">
+			<note>Not including lines or bands forming an angle (<ref>26.3.23</ref>).</note>
+			<section id="1" aux="">One line or one band</section>
+			<section id="2" aux="">Two lines or bands</section>
+			<section id="3" aux="">More than two lines or two bands</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>26.11</ref></text>
+				<head>(associated with Principal Sections <ref>26.11.1</ref>-<ref>26.11.3</ref>)</head>
+				<auxiliary id="5">Thin lines</auxiliary>
+				<auxiliary id="6">Thick lines, bands</auxiliary>
+				<auxiliary id="7">Vertical lines or bands</auxiliary>
+				<auxiliary id="8">Horizontal lines or bands</auxiliary>
+				<auxiliary id="9">Oblique lines or bands</auxiliary>
+				<auxiliary id="10">Straight lines or bands</auxiliary>
+				<auxiliary id="11">Broken lines or bands (except A <ref>26.11.13</ref>)</auxiliary>
+				<auxiliary id="12">Curved lines or bands (except A <ref>26.11.13</ref>)</auxiliary>
+				<auxiliary id="13">Wavy lines or bands, zigzag lines or bands<note>Wavy lines or bands consist of more than one curve. Lines or bands with a single curve are classified in A <ref>26.11.12</ref>.</note></auxiliary>
+				<auxiliary id="14">Dotted lines or bands</auxiliary>
+				<auxiliary id="21">Set of lines evoking speed or propulsion</auxiliary>
+				<auxiliary id="22">Set of lines evoking sound or electromagnetic waves</auxiliary>
+				<auxiliary id="25">Other lines or bands</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="13" text="OTHER GEOMETRICAL FIGURES, INDEFINABLE DESIGNS">
+			<section id="1">Stains, spots, blots, brush strokes</section>
+			<section id="2">Möbius strips</section>
+			<section id="25">Other geometrical figures, indefinable designs<note>Including scratch marks.</note></section>
+		</division>
+		<division id="15" text="GEOMETRICAL SOLIDS">
+			<section id="1">Spheres</section>
+			<section id="3">Cylinders</section>
+			<section id="5">Cones</section>
+			<section id="7">Pyramids (geometrical figures)</section>
+			<section id="9">Cubes</section>
+			<section id="11">Parallelepipeds</section>
+			<section id="13">Prisms</section>
+			<section id="15">Other polyhedrons</section>
+			<section id="25">Other geometrical solids</section>
+		</division>
+	</category>
+	<category id="27" text="FORMS OF WRITING, NUMERALS">
+		<division id="1" text="LETTERS OR NUMERALS FORMING GEOMETRICAL FIGURES, WRITTEN OR TYPOGRAPHICAL MATTER IN PERSPECTIVE">
+			<note>Includes both a single letter or a single numeral and a group of letters or a group of numerals.</note>
+			<section id="1" aux="">Letters or numerals forming geometrical figures, written or typographical matter in perspective</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>27.1</ref></text>
+				<head>(associated with Principal Section <ref>27.1.1</ref>)</head>
+				<auxiliary id="2">Letters or numerals forming a square or a rectangle (surface or periphery)</auxiliary>
+				<auxiliary id="3">Letters or numerals forming any other quadrilateral (surface or periphery)</auxiliary>
+				<auxiliary id="4">Letters or numerals forming any other polygon (surface or periphery)</auxiliary>
+				<auxiliary id="5">Letters or numerals forming a triangle (surface or periphery)</auxiliary>
+				<auxiliary id="6">Letters or numerals forming a circle or a circumference</auxiliary>
+				<auxiliary id="7">Letters or numerals forming an ellipse (surface or periphery)</auxiliary>
+				<auxiliary id="8">Letters or numerals forming a plano-convex figure</auxiliary>
+				<auxiliary id="9">Letters or numerals forming a plano-concave figure</auxiliary>
+				<auxiliary id="10">Letters or numerals forming a biconvex figure</auxiliary>
+				<auxiliary id="11">Letters or numerals forming a biconcave figure</auxiliary>
+				<auxiliary id="12">Letters or numerals forming a figure in the shape of an arc of a circle</auxiliary>
+				<auxiliary id="13">Letters or numerals forming a figure in the shape of a band with one or more wavy or zigzag sides</auxiliary>
+				<auxiliary id="16">Letters or numerals in perspective (decreasing towards the center, towards one extremity or towards both extremities)</auxiliary>
+				<auxiliary id="25">Letters or numerals forming some other geometrical figure</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="3" text="LETTERS OR NUMERALS REPRESENTING A HUMAN BEING, AN ANIMAL, A PLANT, A HEAVENLY BODY, A NATURAL PHENOMENON OR AN OBJECT">
+			<notes>
+				<note>Includes also punctuation marks representing a human being, an animal, a plant, a heavenly body, a natural phenomenon or an object.</note>
+				<note>Includes both a single letter, a single numeral or a single punctuation mark and a group of letters, a group of numerals or a group of punctuation marks representing a human being, an animal, a plant, a heavenly body, a natural phenomenon or an object.</note>
+			</notes>
+			<section id="1" aux="">Letters or numerals representing a human being or a part of the human body, an animal or a part of an animal's body, a plant, a heavenly body, a natural phenomenon or an object</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>27.3</ref></text>
+				<head>(associated with Principal Section <ref>27.3.1</ref>)</head>
+				<auxiliary id="2">Letters or numerals representing a human being or a part of the human body</auxiliary>
+				<auxiliary id="3">Letters or numerals representing an animal or a part of an animal's body</auxiliary>
+				<auxiliary id="11">Letters or numerals representing a plant</auxiliary>
+				<auxiliary id="12">Letters or numerals representing a heavenly body or a natural phenomenon</auxiliary>
+				<auxiliary id="15">Letters or numerals representing an object</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="5" text="LETTERS PRESENTING A SPECIAL FORM OF WRITING">
+			<note>Includes both one or more letters and a series of letters forming a word.</note>
+			<section id="1" aux="">Letters presenting a special form of writing</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>27.5</ref></text>
+				<head>(associated with Principal Section <ref>27.5.1</ref>)</head>
+				<auxiliary id="2">Letters written in double outline</auxiliary>
+				<auxiliary id="3">Letters in relief or shaded</auxiliary>
+				<auxiliary id="4">Letters embellished or decorated with a drawing or composed of a collection of drawings</auxiliary>
+				<auxiliary id="5">Letters containing written or typographical matter</auxiliary>
+				<auxiliary id="7">Letters surmounted by a sign of disproportionate size<note>Includes, for instance, a letter "i" surmounted by a disproportionate dot, by a star or a flower.</note></auxiliary>
+				<auxiliary id="8">Letters linked to or containing a figurative element<note>Letters representing a human being or a part of the human body, an animal or a part of an animal's body, a plant, a heavenly body, a natural phenomenon or an object are classified in division <ref>27.3</ref>.</note></auxiliary>
+				<auxiliary id="9">Series of letters presenting different forms of writing</auxiliary>
+				<auxiliary id="10">Series of letters in different dimensions</auxiliary>
+				<auxiliary id="11">Letters underlined, overlined, framed or barred by one or more strokes</auxiliary>
+				<auxiliary id="12">Letters crossed or barred by letters, numerals or a figurative element</auxiliary>
+				<auxiliary id="13">Letters in the form of a signature, illegible signatures</auxiliary>
+				<auxiliary id="14">Letters repeated by mirror effect or symmetrically in any position</auxiliary>
+				<auxiliary id="15">Series of letters separated from one another other than by a single space<note>Includes a series of letters separated, for instance, by framing, strokes or varying levels.</note></auxiliary>
+				<auxiliary id="17">Letters in heavy characters</auxiliary>
+				<auxiliary id="19">Letters overlapping</auxiliary>
+				<auxiliary id="21">One letter</auxiliary>
+				<auxiliary id="22">Monograms formed of intertwined, overlapping or otherwise combined letters</auxiliary>
+				<auxiliary id="23">Several letters</auxiliary>
+				<auxiliary id="24">Letters in light-coloured characters on a dark background</auxiliary>
+				<auxiliary id="25">Letters presenting some other special form of writing</auxiliary>
+				<auxiliary id="26">Letters with cutout areas</auxiliary>
+			</auxiliaries>
+		</division>
+		<division id="7" text="NUMERALS PRESENTING A SPECIAL FORM OF WRITING">
+			<section id="1" aux="">Numerals presenting a special form of writing</section>
+			<auxiliaries>
+				<text>Auxiliary Sections of Division <ref>27.7</ref></text>
+				<head>(associated with Principal Section <ref>27.7.1</ref>)</head>
+				<auxiliary id="2">Numerals written in double outline</auxiliary>
+				<auxiliary id="3">Numerals in relief or shaded</auxiliary>
+				<auxiliary id="4">Numerals embellished or decorated with a drawing containing inscriptions or composed of a collection of drawings</auxiliary>
+				<auxiliary id="11">Numerals juxtaposed or joined to a letter or a figurative element</auxiliary>
+				<auxiliary id="12">Numerals crossed or barred by letters or numerals or a figurative element</auxiliary>
+				<auxiliary id="13">Numerals in handwritten or simulated handwritten characters</auxiliary>
+				<auxiliary id="14">Numerals repeated by mirror effect or symmetrically in any position</auxiliary>
+				<auxiliary id="17">Numerals in heavy characters</auxiliary>
+				<auxiliary id="19">Numerals overlapping or composed of irregular characters or arranged irregularly</auxiliary>
+				<auxiliary id="21">One numeral</auxiliary>
+				<auxiliary id="23">Roman numerals</auxiliary>
+				<auxiliary id="24">Numerals in light-coloured characters on a dark background</auxiliary>
+				<auxiliary id="25">Numerals presenting some other special form of writing</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+	<category id="28" text="INSCRIPTIONS IN VARIOUS CHARACTERS">
+		<note>Naturally, no account should be taken, in a given country, of the divisions relating to inscriptions in characters normally used in that country. In such cases, the inscriptions constitute word marks.</note>
+		<division id="1" text="INSCRIPTIONS IN ARABIC CHARACTERS"/>
+		<division id="3" text="INSCRIPTIONS IN CHINESE, JAPANESE OR KOREAN CHARACTERS"/>
+		<division id="5" text="INSCRIPTIONS IN CYRILLIC CHARACTERS"/>
+		<division id="7" text="INSCRIPTIONS IN GREEK CHARACTERS"/>
+		<division id="9" text="INSCRIPTIONS IN HEBREW CHARACTERS"/>
+		<division id="11" text="INSCRIPTIONS IN LATIN CHARACTERS"/>
+		<division id="17" text="INSCRIPTIONS IN HISTORICAL, CUNEIFORM OR HIEROGLYPHIC CHARACTERS"/>
+		<division id="19" text="INSCRIPTIONS IN OTHER CHARACTERS"/>
+	</category>
+	<category id="29" text="COLOURS">
+		<division id="1" text="COLOURS">
+			<section id="1" aux="">Red, pink, orange</section>
+			<section id="2" aux="">Yellow, gold</section>
+			<section id="3" aux="">Green</section>
+			<section id="4" aux="">Blue</section>
+			<section id="5" aux="">Violet</section>
+			<section id="6" aux="">White, grey, silver</section>
+			<section id="7" aux="">Brown</section>
+			<section id="8" aux="">Black</section>
+			<section id="12">Two predominant colours</section>
+			<section id="13">Three predominant colours</section>
+			<section id="14" aux="">Four colours</section>
+			<section id="15" aux="">Five colours and over</section>
+			<auxiliaries>
+				<text>Auxiliary Section of Division <ref>29.1</ref></text>
+				<head>(associated with Principal Sections <ref>29.1.1</ref>-<ref>29.1.8</ref>, <ref>29.1.14</ref>, <ref>29.1.15</ref>)</head>
+				<auxiliary id="11">One predominant colour</auxiliary>
+			</auxiliaries>
+		</division>
+	</category>
+</index>

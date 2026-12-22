@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="vienna-token" content="__LOCAL_TOKEN__">
+  <title>Венская классификация · локальный сервис</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <span class="eyebrow">ЛОКАЛЬНЫЙ ИНСТРУМЕНТ</span>
+  <h1>Венская классификация</h1>
+  <p>Подбор нескольких кодов для изображения товарного знака. Файлы обрабатываются на этом компьютере.</p>
+</header>
+<section class="panel controls" aria-label="Настройки классификации">
+  <div class="modes">
+    <button id="mode-one" aria-pressed="true" type="button">Одно изображение</button>
+    <button id="mode-folder" aria-pressed="false" type="button">Папка изображений</button>
+    <button id="mode-batch" aria-pressed="false" type="button">Фоновая классификация</button>
+  </div>
+  <div class="pickers">
+    <label id="file-wrap" for="file">Изображение<input id="file" type="file" accept=".jpg,.jpeg,.png,.webp,.bmp,.gif,.tif,.tiff,.ico"></label>
+    <label id="folder-wrap" for="folder" hidden>Папка с изображениями<input id="folder" type="file" webkitdirectory multiple></label>
+    <label for="level">Уровень
+      <select id="level"><option value="section">Разделы (1.1.1)</option><option value="division">Подразделы (1.1)</option><option value="category">Категории (1)</option></select>
+    </label>
+    <label for="top">Кодов на файл<input id="top" type="number" min="1" max="30" value="8" required></label>
+  </div>
+  <div class="actions">
+    <button id="start" type="button" class="primary" disabled>Классифицировать</button>
+    <button id="cancel" type="button" hidden>Остановить</button>
+    <button id="export" type="button" disabled>Скачать JSON</button>
+  </div>
+  <p class="hint">Gemma описывает детали изображения, затем Qwen подбирает коды. Обе модели загружает <code>qwen-setup.bat</code>.</p>
+  <p id="batch-help" class="hint" hidden>JSON сохраняются рядом с изображениями, включая подпапки. Можно закрыть вкладку, пока работает Vienna Local.</p>
+  <p id="status" role="status" aria-live="polite">Выберите изображение или папку.</p>
+  <progress id="progress" hidden aria-label="Прогресс"></progress>
+</section>
+<section class="panel" id="results-panel" hidden aria-labelledby="out-title">
+  <h2 id="out-title">Результаты</h2>
+  <img id="preview" alt="Выбранное изображение" hidden>
+  <p class="hint">Qwen показывает порядок кодов без численной оценки. Перед официальной подачей проверьте предложенные коды. Вспомогательные коды отмечены отдельно.</p>
+  <div id="results"></div>
+</section>
+<footer><a href="/taxonomy.json" download="vienna-taxonomy.json">Скачать структурированный справочник</a><p>Первый запуск модели требует интернета для загрузки весов. Файл справочника: full.xml.</p></footer>
+</main>
+</body>
+</html>
