@@ -2,6 +2,8 @@
 
 Локальный классификатор изображений товарных знаков для Windows 10/11 x64. Gemma 4 12B выделяет предметы, формы, цвета и другие детали. Qwen3-VL 8B сверяет их с изображением и подбирает коды Венской классификации из `full.xml`.
 
+![Vienna Local: исходная эмблема и семь предложенных классов](https://github.com/user-attachments/assets/8bb6d366-e4f7-4570-83a8-26162d2e0dbc)
+
 ## Запуск
 
 1. Установите Python 3.12 x64 с Python Launcher и [Ollama для Windows](https://ollama.com/download/windows).
